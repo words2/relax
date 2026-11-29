@@ -25,6 +25,7 @@
     async function loadFeed() {
       const response = await fetch("posts.json?x=" + Date.now(), {cache: "no-store"});
       const posts = await response.json();
+      posts.sort((a, b) => new Date(b.date || 0) - new Date(a.date || 0));
       const feed = document.getElementById("feed");
       const empty = document.getElementById("empty");
       feed.innerHTML = "";
