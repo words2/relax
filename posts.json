@@ -1,1 +1,299 @@
-[]
+[
+  {
+    "id": "63c9b290f30a84dce7d3",
+    "title": "BBC Earth | Sustainable Business",
+    "url": "https://www.bbc.com/future-planet/sustainable-business",
+    "source": "BBC",
+    "date": "2026-11-29T20:05:54+00:00",
+    "summary": "BBC Earth brings you the latest Sustainable Business coverage from around the world",
+    "image": "https://ichef.bbci.co.uk/images/ic/raw/p0pk35zn.jpg"
+  },
+  {
+    "id": "9f7db8957b514b1404d1",
+    "title": "Technology of Business | Latest News & Updates | BBC News",
+    "url": "https://www.bbc.com/business/technology-of-business",
+    "source": "BBC",
+    "date": "2026-11-29T20:05:54+00:00",
+    "summary": "Get all the latest news, live updates and content about Technology of Business from across the BBC.",
+    "image": "https://ichef.bbci.co.uk/images/ic/raw/p0pk35zn.jpg"
+  },
+  {
+    "id": "b4c48a67a8849ca40bfa",
+    "title": "BBC Technology | Artificial Intelligence",
+    "url": "https://www.bbc.com/technology/artificial-intelligence",
+    "source": "BBC",
+    "date": "2026-11-29T20:05:54+00:00",
+    "summary": "BBC Technology brings you the latest in Technology news and coverage from around the world",
+    "image": "https://ichef.bbci.co.uk/images/ic/raw/p0pk35zn.jpg"
+  },
+  {
+    "id": "e88602fc36f3261d5252",
+    "title": "BBC Travel | Culture & Experiences",
+    "url": "https://www.bbc.com/travel/cultural-experiences",
+    "source": "BBC",
+    "date": "2026-11-29T20:05:54+00:00",
+    "summary": "BBC Travel brings you the latest Culture & Experiences coverage from around the world",
+    "image": "https://ichef.bbci.co.uk/images/ic/raw/p0pk35zn.jpg"
+  },
+  {
+    "id": "a5b4c8ee7eea5ef4c5ec",
+    "title": "To the Ends of the Earth",
+    "url": "https://www.bbc.com/travel/to-the-ends-of-the-earth",
+    "source": "BBC",
+    "date": "2026-11-29T20:05:54+00:00",
+    "summary": "",
+    "image": "https://ichef.bbci.co.uk/images/ic/raw/p0pk35zn.jpg"
+  },
+  {
+    "id": "8d062b01de6dc5c73cc5",
+    "title": "Intelligence Revolution | BBC Technology",
+    "url": "https://www.bbc.com/technology/intelligence-revolution",
+    "source": "BBC",
+    "date": "2026-11-29T20:05:54+00:00",
+    "summary": "BBC's Intelligence Revolution series explores how AI is transforming our world. We're exploring a new era of intelligence, where the limits of our own capabilities are being expanded – making the impossible, possible.",
+    "image": "https://ichef.bbci.co.uk/images/ic/raw/p0pk35zn.jpg"
+  },
+  {
+    "id": "8e2f72d8cf9d3318ded4",
+    "title": "Aus- und Weiterbildung",
+    "url": "https://www.koeln.de/branchen/aus-und-weiterbildungen/a/1779",
+    "source": "koeln.de",
+    "date": "2026-11-29T20:05:54+00:00",
+    "summary": "Hervorragende Übersicht auf dem offiziellen Stadtportal für Aus- und Weiterbildungen Köln. 12 Einträge mit Infos, Öffnungszeiten, Bewertungen, Adressen und Stadtplan.",
+    "image": ""
+  },
+  {
+    "id": "37b5cc8f0282896d6192",
+    "title": "Aktuelles Wetter - Orte",
+    "url": "https://www.radioeins.de/wetter/orte.htm/id=6510399.html",
+    "source": "radioeins",
+    "date": "2026-11-29T20:05:54+00:00",
+    "summary": "Aktuelle Wetterdaten, Wetterkarte und die Aussichten für sieben Tage für Berlin und Brandenburg.",
+    "image": "https://www.radioeins.de"
+  },
+  {
+    "id": "848152da4b8cb2ffed39",
+    "title": "Wetter – Wetterkarte",
+    "url": "https://www.radioeins.de/themen/wetter/",
+    "source": "radioeins",
+    "date": "2026-11-29T20:05:54+00:00",
+    "summary": "Wetter Aussichten Berlin und Brandenburg: heute - morgen - übermorgen - die nächsten Tage",
+    "image": "https://www.radioeins.de"
+  },
+  {
+    "id": "605199f94986653c2fea",
+    "title": "studioeins – live, Store & Café",
+    "url": "https://www.radioeins.de/themen/stadtleben/studioeins/",
+    "source": "radioeins",
+    "date": "2026-11-29T20:05:54+00:00",
+    "summary": "radioeins holt die Kulturszene auf die Bühne. Im studioeins im Bikini Berlin. Wir hoffen, Sie bald persönlich bei einer unserer Sendungen begrüßen zu dürfen, wenn unsere Moderator*innen mit Gästen aus der Welt von Musik, Kunst und Kultur erzählen, wenn Musiker*innen zu ihren Instrumenten greifen oder Literat*innen aus ihren neuesten Werken vorlesen, Schauspieler*innen über neue Projekte und Regisseur*innen über neue Inszenierungen sprechen. Sie sind herzlich eingeladen, unsere Live-Sendung monta",
+    "image": "https://www.radioeins.de/content/dam/rbb/rad/bilder0/202210/studioeins-169.png.png/size=708x398.png"
+  },
+  {
+    "id": "8de62f6eeb675203a21e",
+    "title": "Slovensko čaká poriadne mrazivá noc. V údoliach klesne teplota až na mínus 21 stupňov",
+    "url": "https://www.aktuality.sk/clanok/FXm3i9P/slovensko-caka-poriadne-mraziva-noc-v-udoliach-klesne-teplota-az-na-minus-21-stupnov/",
+    "source": "Aktuality",
+    "date": "2026-11-29T20:00:00+00:00",
+    "summary": "Obyvateľov Slovenska čaká v noci na pondelok (30. novembra) mimoriadne chladné počasie so silnými mrazmi, ktoré v údoliach udrú silou presahujúcou dvadsať stupňov pod nulou.",
+    "image": "https://img.aktuality.sk/foto/pocasie/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/ZRnktkpTURBXy81MmI5MDM2OTI2NDIxMmJjZDE1OWI1OGRhYzNiMDJlYS5qcGeSlQMAJ80E5s0CwZUCzQfQAMLD?st=9VhXLbtbj-7NDbjOLZyclFaADfcIyveroBLzZJMuoHs&ts=1795906800&e=0"
+  },
+  {
+    "id": "1580edb8a60c02c0f9bc",
+    "title": "Pussy Riot im Interview: „Was in Russland passiert, kann sich überall wiederholen“",
+    "url": "https://taz.de/Pussy-Riot-im-Interview/!6234057/",
+    "source": "taz",
+    "date": "2026-11-29T19:05:00+00:00",
+    "summary": "Die Repressionen in Russland sind noch brutaler geworden, sagt Maria Aljochina. Nun kommt sie mit ihrem Kollektiv Pussy Riot wieder auf Tournee. mehr...",
+    "image": "https://taz.de/picture/8893063/948/42665989.jpeg"
+  },
+  {
+    "id": "b97b257d3177d2028dc6",
+    "title": "Ženy, ktoré sa nenarodili ako matky? Alebo preťaženie: Priala by som si, aby téma materstva nebola tabuizovaná, hovorí klinická psychologička",
+    "url": "https://www.aktuality.sk/clanok/xD9qFeq/zeny-ktore-sa-nenarodili-ako-matky-priala-by-som-si-aby-tema-materstva-nebola-tabuizovana-vysvetluje-klinicka-psychologicka/",
+    "source": "Aktuality",
+    "date": "2026-11-29T19:02:30+00:00",
+    "summary": "Presvedčenia o materstve sú ovplyvnené niekoľkými faktormi, ako sú stereotypy reprodukcie verzus produktivity, očakávané pozitívne pocity z materstva a snaha byť celý čas dokonalou matkou, akú spoločnosť zobrazuje, t. j. milujúcou a obetavou matkou… Viac vysvetľuje klinická psychologička.",
+    "image": "https://img.aktuality.sk/foto/zeny-ktore-sa-nenarodili-ako-matky-priala-by-som-si-aby-tema-materstva-nebola-tabuizovana-vysvetluje-klinicka-psychologicka/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/iBIktkpTURBXy8yZDI0ZDM1ZjdhNjcxYmFlYzczNjVkNDgyM2E0MWE3MC5qcGeSlQMBFs0H_s0EgJUCzQfQAMLD?st=IqDv3jC21LIEl3GZ1tabh5lFyIFliqthmyDSSFDd7z4&ts=1795906800&e=0"
+  },
+  {
+    "id": "1282520519a1fdd67604",
+    "title": "Regierungsbildung in Israel: Netanjahu ist disqualifiziert",
+    "url": "https://taz.de/Regierungsbildung-in-Israel/!6234188/",
+    "source": "taz",
+    "date": "2026-11-29T18:58:00+00:00",
+    "summary": "Eisenkot hat die Verhandlungen mit Netanjahu über eine „Einheitsregierung“ in Israel vorerst abgebrochen. Es stehen ohnehin bessere Partner bereit. mehr...",
+    "image": "https://taz.de/picture/8893729/948/634752388.jpeg"
+  },
+  {
+    "id": "0556f09103f0159e3be8",
+    "title": "Schmuggel nach Gaza: Von Brüdern und Systemlücken",
+    "url": "https://taz.de/Schmuggel-nach-Gaza/!6230288/",
+    "source": "taz",
+    "date": "2026-11-29T18:57:00+00:00",
+    "summary": "Drei blinde Brüder aus Israel machten einst mit spektakulären Telefonbetrügereien Schlagzeilen. Nun soll einer von ihnen am Schmuggel nach Gaza beteiligt sein. mehr...",
+    "image": "https://taz.de/picture/8866136/948/42666015.jpeg"
+  },
+  {
+    "id": "8d2bca96d218c0ad9795",
+    "title": "Španielsko hlási rekordnú účasť vo voľbách: Dve hodiny pred uzavretím miestností odvolilo už vyše 68 percent ľudí",
+    "url": "https://www.aktuality.sk/clanok/UCoITXK/spanielsko-hlasi-rekordnu-ucast-vo-volbach-dve-hodiny-pred-uzavretim-miestnosti-odvolilo-uz-vyse-68-percent-ludi/",
+    "source": "Aktuality",
+    "date": "2026-11-29T18:27:40+00:00",
+    "summary": "Súčasný údaj je o 15 percentuálnych bodov vyšší než v rovnakom čase počas volieb v roku 2023 a už prekonal aj vtedajšiu konečnú účasť.",
+    "image": "https://img.aktuality.sk/foto/predcasne-parlamentne-volby-v-spanielsku-reutersjuan-medina/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/EibktkpTURBXy9iZjA2NGU0MmQ3OTc0MzMwODMwMjdiODRmMzFjODAxNS5qcGeSlQMAMs0L7s0GtpUCzQfQAMLD?st=Zdae-z9kYiAmavc1sBTCXkwPdrWax19sBGZ4R4z4NK8&ts=1795906800&e=0"
+  },
+  {
+    "id": "2743fc48f8ce7e53c65f",
+    "title": "Takýto debut v Serii A nikto nemal 70 rokov. Bobček nastrieľal hetrik pod 25 minút",
+    "url": "https://www.ta3.com/sport/clanok/1085267/takyto-debut-v-serii-a-nikto-nemal-70-rokov-bobcek-nastrielal-hetrik-pod-25-minut",
+    "source": "TA3",
+    "date": "2026-11-29T18:00:35+00:00",
+    "summary": "Slovenský útočník rozhodol o výhre Frosinone nad Parmou 3:0, diváci mu pri striedaní tlieskali postojačky.",
+    "image": "https://www.ta3.com/cdn/2026/11/29/1418549/16x9-big/taliansko-bobcek.jpg?v=59211"
+  },
+  {
+    "id": "28e1a0e567b044a13dc4",
+    "title": "Šutaj Eštok ľutuje, že priviedol Migaľa do politiky. Ten mu odpovedal zoznamom káuz Hlasu",
+    "url": "https://www.ta3.com/politika/clanok/1085259/sutaj-estok-lutuje-ze-priviedol-migala-do-politiky-ten-mu-odpovedal-zoznamom-kauz-hlasu",
+    "source": "TA3",
+    "date": "2026-11-29T16:45:22+00:00",
+    "summary": "Predseda Hlasu v relácii ta3 V politike povedal, že Migaľ si nezaslúži ďalšiu pozornosť.",
+    "image": "https://www.ta3.com/cdn/2026/11/29/1418547/16x9-big/sutaj-estok-migal.jpg?v=54041"
+  },
+  {
+    "id": "b5a9ce36e95c996c68be",
+    "title": "Beach-Boys-Mitgründer Mike Love ist tot",
+    "url": "https://www.tagesschau.de/kultur/beach-boys-mike-love-gestorben-100.html",
+    "source": "tagesschau",
+    "date": "2026-11-29T07:16:03+00:00",
+    "summary": "Mit dem Sound von Sommer, Strand und guter Laune sind die Beach Boys von der US-Westküste in den 1960er-Jahren berühmt geworden. Nun ist der Mitgründer der Band, Mike Love, im Alter von 85 Jahren gestorben.",
+    "image": "https://images.tagesschau.de/image/a6db0293-daaa-4293-afbe-093402a3d6c1/AAABoiYmgDU/AAABnSSvrFg/16x9-big/love-mike-100.jpg?width=1920"
+  },
+  {
+    "id": "64ed178d6cc589d6643a",
+    "title": "Sánchez podľa prieskumov tesne prehral španielske voľby. Ľudovci môžu vládnuť s krajne pravicovým Voxom",
+    "url": "https://www.ta3.com/zahranicie/clanok/1085193/spanielsko-rozhoduje-o-svojej-buducnosti-volby-mozu-po-desatrociach-otvorit-dvere-krajnej-pravici",
+    "source": "TA3",
+    "date": "2026-11-29T05:58:00+00:00",
+    "summary": "Krajne pravicový Vox môže po voľbách získať historicky silné postavenie.",
+    "image": "https://www.ta3.com/cdn/2026/11/29/1418425/16x9-big/spanielsko-volby.jpg?v=17033"
+  },
+  {
+    "id": "c3fa1d657b5f07fa34d3",
+    "title": "Zvyknete často stolovať s blízkymi? Tento obyčajný zvyk je v skutočnosti dôležitejší, než by sa zdalo",
+    "url": "https://doma.aktuality.sk/diy-a-inspiracia/zvyknete-casto-stolovat-s-blizkymi-tento-obycajny-zvyk-je-v-skutocnosti-dolezitejsi-nez-by-sa-mohlo-zdat/",
+    "source": "Aktuality Doma",
+    "date": "2026-11-28T23:18:34+00:00",
+    "summary": "Spoločné stolovanie obvykle vnímame ako tradíciou či zvyk. Avšak to, že sa za jedným stolom stretnú viacerí, môže mať význam aj pre naše vzťahy a psychickú pohodu. Veď čítajte.",
+    "image": "https://doma.aktuality.sk/wp-content/uploads/2026/10/skupina-priatelov-obeduje.jpg"
+  },
+  {
+    "id": "eaeda1339277de895e61",
+    "title": "Zaberá vám pranie oblečenia priveľa času? Osvojte si pár jednoduchých zvykov a zmeňte to",
+    "url": "https://doma.aktuality.sk/interier/osvojte-si-tieto-zvyky-odnaucia-vas-prat-castejsie-nez-naozaj-musite/",
+    "source": "Aktuality Doma",
+    "date": "2026-11-27T23:28:42+00:00",
+    "summary": "Koľkokrát ste prišli domov, vyzliekli sa a oblečenie automaticky hodili do koša na bielizeň? Mali ste ho síce na sebe celý deň, no nebolo špinavé ani prepotené. Možno je načase posvietiť si na vaše pracie návyky...",
+    "image": "https://doma.aktuality.sk/wp-content/uploads/2026/10/pranie-oblecenia.jpg"
+  },
+  {
+    "id": "447bc9dfd8d73dd277b0",
+    "title": "Helge Schneider sagt Tschüss - vielleicht",
+    "url": "https://www.tagesschau.de/kultur/helge-schneider-abschiedstournee-100.html",
+    "source": "tagesschau",
+    "date": "2026-11-27T15:23:02+00:00",
+    "summary": "Helge Schneider verbindet avancierten Jazz mit anarchischem Humor. 2027 geht der selbsternannte Klimperclown auf Abschiedstournee. Fragt sich nur: Meint er das ernst? Von Christoph Ohrem.",
+    "image": "https://images.tagesschau.de/image/03f3ac8f-c4fe-46a2-9164-8aef58835994/AAABohzZcDA/AAABnSSvrFg/16x9-big/schneider-214.jpg?width=1920"
+  },
+  {
+    "id": "f58c9eb1d83d316b8672",
+    "title": "Chladný, nemoderný byt dostal novú tvár. Dnes je z neho jedinečné staromestské bývanie - Doma.sk",
+    "url": "https://doma.aktuality.sk/interier/chladny-nemoderny-byt-dostal-novu-tvar-dnes-je-z-neho-jedinecne-staromestske-byvanie/",
+    "source": "Aktuality Doma",
+    "date": "2026-11-27T06:36:49+00:00",
+    "summary": "Keby mohol tento byt rozprávať, jeho príbeh by bol zrejme plný kontrastov. Pochádza zo staršej zástavby v centre mesta z konca 50. rokov minulého storočia – z obdobia, keď sa technické normy a štandardy bývania len začínali typizovať.",
+    "image": "https://doma.aktuality.sk/wp-content/uploads/2026/11/byt-v-Banskej-Bystrici.jpg"
+  },
+  {
+    "id": "971379801683b9da5e1e",
+    "title": "Deutsche Firmen forschen an Technik für Waffendepots im Weltraum",
+    "url": "https://www.tagesschau.de/wissen/waffendepots-orbit-100.html",
+    "source": "tagesschau",
+    "date": "2026-11-26T19:15:35+00:00",
+    "summary": "Angesichts der globalen Bedrohungslage gewinnt der Weltraum beim Thema Verteidigung an Bedeutung. Eine neue Technologie aus Deutschland soll den schnellen Transport von Waffen aus dem Orbit auf die Erde ermöglichen. Von U. Gradwohl und L.Wager.",
+    "image": "https://images.tagesschau.de/image/1b467c13-52f4-4d93-8299-ea82deefda42/AAABohgyC2k/AAABnSSvrFg/16x9-big/konzeptzeichnungen-atmos-100.jpg?width=1920"
+  },
+  {
+    "id": "8c98eb3967a0abde5750",
+    "title": "Mit 65 Jahren: Duran-Duran-Gitarrist Andy Taylor gestorben",
+    "url": "https://www.tagesschau.de/kultur/andy-taylor-gestorben-100.html",
+    "source": "tagesschau",
+    "date": "2026-11-25T23:56:55+00:00",
+    "summary": "Andy Taylor, der ursprüngliche Gitarrist der englischen New-Wave-Band Duran Duran, ist gestorben. Mit seinen von Rock und Funk inspirierten Gitarrenriffs prägte Taylor den Sound der Band.",
+    "image": "https://images.tagesschau.de/image/7e083346-67cf-4595-8a61-224c5171e1f2/AAABohUWYUc/AAABnSSvrFg/16x9-big/andytaylor-100.jpg?width=1920"
+  },
+  {
+    "id": "c5329aefe344cc11d81a",
+    "title": "Asteroiden-Abwehr - einfach schießen und hoffen reicht nicht",
+    "url": "https://www.tagesschau.de/wissen/sonde-hera-asteroid-100.html",
+    "source": "tagesschau",
+    "date": "2026-11-25T17:30:09+00:00",
+    "summary": "Was tun, wenn ein Asteroid auf die Erde zusteuert? Die Sonde \"Hera\" untersucht einen Asteroiden, an dem so ein Abwehrversuch getestet wurde. Noch fehlen viele Informationen, klar ist aber: Einfach wird das nicht. Von David Beck.",
+    "image": "https://images.tagesschau.de/image/9b19d595-4f81-4faa-afa8-da07ce146ae8/AAABohNpmOQ/AAABnSSvrFg/16x9-big/didymos-asteroid-100.jpg?width=1920"
+  },
+  {
+    "id": "ab1bc69c22db6e919541",
+    "title": "Drei Supermonde in Folge: Was macht einen Mond super?",
+    "url": "https://www.tagesschau.de/wissen/weltraum/drei-supermonde-hintereinander-100.html",
+    "source": "tagesschau",
+    "date": "2026-11-24T12:55:34+00:00",
+    "summary": "Heute geht es los: Bei drei Vollmonden - im November, Dezember und Januar - wird der Mond der Erde besonders nahe sein. Das macht sie zu sogenannten Supermonden. Was genau steckt dahinter? Von Heike Westram.",
+    "image": "https://images.tagesschau.de/image/9bf436b6-c149-4ada-8b0a-810c336c5283/AAABog0dhTk/AAABnSSvrFg/16x9-big/supermond-220.jpg?width=1920"
+  },
+  {
+    "id": "8a51bf2328032102390f",
+    "title": "Schaltsekunde abgeschafft - kommt dafür die Schaltstunde?",
+    "url": "https://www.tagesschau.de/wissen/forschung/schaltsekunde-abschaffung-100.html",
+    "source": "tagesschau",
+    "date": "2026-11-23T10:28:51+00:00",
+    "summary": "Ein internationales Gremium hat festgelegt: Künftig wird es keine Schaltsekunden mehr geben. 27 Mal wurde sie genutzt, um unsere Uhren mit der astronomischen Zeit in Einklang zu halten. Ein neues System käme erst im Jahr 3000 zum Einsatz.",
+    "image": "https://images.tagesschau.de/image/b4e4b924-0099-42ab-8160-91d374e1db68/AAABoUUxIP8/AAABnSSvrFg/16x9-big/schaltsekunde-104.jpg?width=1920"
+  },
+  {
+    "id": "48750572c4d4c9063167",
+    "title": "Riemannsche Vermutung: Mathe-Jahrhundertproblem mit KI gelöst?",
+    "url": "https://www.tagesschau.de/wissen/forschung/anthropic-riemannsche-vermutung-loesung-100.html",
+    "source": "tagesschau",
+    "date": "2026-11-23T07:46:12+00:00",
+    "summary": "Die Riemannsche Vermutung über Primzahlen gilt als eines der größten Probleme der Mathematik. Nun könnte sie mithilfe der KI von Anthropic gelöst worden sein - fast zeitgleich mit dem Börsengang des US-Unternehmens.",
+    "image": "https://images.tagesschau.de/image/0f0e8b4e-d884-4b6e-b9b7-7928a016f4c0/AAABof8F-Zo/AAABnSSvrFg/16x9-big/primzahlen-102.jpg?width=1920"
+  },
+  {
+    "id": "58657cf33a34fc419d0a",
+    "title": "Warum die Jugend der Gen Z im Dauerkrisenmodus steckt",
+    "url": "https://www.tagesschau.de/wissen/forschung/jugendliche-in-der-dauerkrise-100.html",
+    "source": "tagesschau",
+    "date": "2026-11-20T11:40:13+00:00",
+    "summary": "Von Kriegen bis Klimawandel - Jugendliche sehen sich stärker als frühere Generationen durch einen Mix aus Dauerkrisen bedroht. Von der Politik fühlen sie sich im Stich gelassen und fürchten um ihre Zukunft. Von Sven Kästner.",
+    "image": "https://images.tagesschau.de/image/a5e5ea97-886a-406c-bbd2-8621dc969149/AAABofgQRSk/AAABnSSvrFg/16x9-big/schild-zukunftsangst-100.jpg?width=1920"
+  },
+  {
+    "id": "106cb3e02db6aeb4631c",
+    "title": "Das Phantom der Oper in Köln 2026 - Infos, Tickets, Termine",
+    "url": "https://www.koeln.de/veranstaltungen/phantom-der-oper-musical/",
+    "source": "koeln.de",
+    "date": "2026-03-31T13:18:22+00:00",
+    "summary": "\"Das Phantom der Oper\" ist eines der weltweit bekanntesten Musicals. In Köln läuft \"Das Phantom der Oper\" ab dem 5. November 2026 im Musical Dome.",
+    "image": "https://www.koeln.de/wp-content/uploads/2026/11/phantom-der-oper-07-Julian-Huke-Photography-2026-2000.jpg"
+  },
+  {
+    "id": "1ece725ab543c080c797",
+    "title": "Weihnachtsmärkte in Köln 2026 I koeln.de",
+    "url": "https://www.koeln.de/weihnachten/weihnachtsmaerkte-koeln/",
+    "source": "koeln.de",
+    "date": "2023-09-01T06:50:56+00:00",
+    "summary": "Weihnachtsmarkt am Dom oder in der Altstadt: Übersicht der Weihnachtsmärkte in Köln und Umgebung 2026 mit Öffnungszeiten, Stadtplan, Verkehr und Übernachtung.",
+    "image": "https://www.koeln.de/wp-content/uploads/2023/08/weihnachtsmarkt-am-koelner-dom-imago-futureimage-95332928-1.jpg"
+  }
+]
