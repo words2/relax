@@ -138,7 +138,13 @@ def html_fallback(page_url, content, limit=8):
         if len(out) >= limit:
             break
     return out
-
+def find_date(soup):
+    for tag in soup.find_all("script", type="application/ld+json"):
+        m = re.search(r'"datePublished"\s*:\s*"([^"]+)"', tag.get_text() or "")
+        if m and parse_dt(m.group(1)):
+            return parse_dt(m.group(1))
+    t = soup.find("time", attrs={"datetime": True})
+    return parse_dt(t["datetime"]) if t else ""
 def enrich_article(session, post):
     try:
         r = session.get(post["url"], timeout=12)
