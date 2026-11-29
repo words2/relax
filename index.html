@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Feed</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="feed-wrap">
+    <section id="feed" class="feed" aria-live="polite"></section>
+    <p id="empty" class="empty" hidden>Feed zatiaľ neobsahuje žiadne články.</p>
+  </main>
+  <script>
+    function formatDate(iso) {
+      const d = new Date(iso);
+      if (!iso || isNaN(d)) return "";
+      const p = Object.fromEntries(new Intl.DateTimeFormat("sk-SK", {
+        timeZone: "Europe/Bratislava", day: "numeric", month: "numeric", year: "numeric",
+        hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+      }).formatToParts(d).map(x => [x.type, x.value]));
+      return `${p.day}. ${p.month}. ${p.year} · ${p.hour}:${p.minute}`;
+    }
+
+    async function loadFeed() {
+      const response = await fetch("posts.json?x=" + Date.now(), {cache: "no-store"});
+      const posts = await response.json();
+      const feed = document.getElementById("feed");
+      const empty = document.getElementById("empty");
+      feed.innerHTML = "";
+      empty.hidden = posts.length > 0;
+      for (const post of posts) {
+        const article = document.createElement("article");
+        article.className = "post";
+        if (post.image) {
+          const imageLink = document.createElement("a");
+          imageLink.href = post.url;
+          imageLink.target = "_blank";
+          imageLink.rel = "noopener noreferrer";
+          const image = document.createElement("img");
+          image.className = "post-image";
+          image.src = post.image;
+          image.alt = "";
+          image.loading = "lazy";
+          image.referrerPolicy = "no-referrer";
+          image.onerror = () => imageLink.remove();
+          imageLink.append(image);
+          article.append(imageLink);
+        }
+        const title = document.createElement("a");
+        title.className = "title";
+        title.href = post.url;
+        title.target = "_blank";
+        title.rel = "noopener noreferrer";
+        title.textContent = post.title;
+        const meta = document.createElement("div");
+        meta.className = "meta";
+        meta.textContent = [post.source, formatDate(post.date)].filter(Boolean).join(" · ");
+        article.append(title, meta);
+        if (post.summary) {
+          const summary = document.createElement("p");
+          summary.className = "summary";
+          summary.textContent = post.summary;
+          article.append(summary);
+        }
+        feed.append(article);
+      }
+    }
+
+    function run() {
+      loadFeed().catch(() => {
+        const e = document.getElementById("empty");
+        e.hidden = false;
+        e.textContent = "Feed sa nepodarilo načítať.";
+      });
+    }
+    run();
+    setInterval(run, 5 * 60 * 1000);
+  </script>
+</body>
+</html>

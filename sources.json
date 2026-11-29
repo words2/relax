@@ -1,0 +1,106 @@
+{
+  "sources": [
+    {
+      "url": "https://dennikn.sk/tema/moralka/"
+    },
+    {
+      "url": "https://www.sme.sk/tech/clovek"
+    },
+    {
+      "url": "https://taz.de/Gesellschaft/Alltag/!p4632/"
+    },
+    {
+      "url": "https://www.bbc.com/future-planet"
+    },
+    {
+      "url": "https://taz.de/Gesellschaft/Reise/!p4638/"
+    },
+    {
+      "url": "https://www.sme.sk/tech/biologia"
+    },
+    {
+      "url": "https://blog.sme.sk/?ref=menu"
+    },
+    {
+      "url": "https://www.ta3.com/spolocnost"
+    },
+    {
+      "url": "https://www.ta3.com/cestovanie"
+    },
+    {
+      "url": "https://www.bbc.com/travel"
+    },
+    {
+      "url": "https://www.bbc.com/travel/cultural-experiences"
+    },
+    {
+      "url": "https://www.bbc.com/travel/adventures"
+    },
+    {
+      "url": "https://www.aktuality.sk/cestovanie/"
+    },
+    {
+      "url": "https://doma.aktuality.sk/"
+    },
+    {
+      "url": "https://taz.de/Oeko/Wissenschaft/!p4636/"
+    },
+    {
+      "url": "https://www.sme.sk/tech"
+    },
+    {
+      "url": "https://dennikn.sk/veda/"
+    },
+    {
+      "url": "https://dennikn.sk/tema/vedecky-podcast-n2/"
+    },
+    {
+      "url": "https://www.bbc.com/technology"
+    },
+    {
+      "url": "https://www.aktuality.sk/tema/veda-vyskum-nasa-sanca/"
+    },
+    {
+      "url": "https://www.ta3.com/veda"
+    },
+    {
+      "url": "https://www.tagesschau.de/wissen"
+    },
+    {
+      "url": "https://www.tagesschau.de/wissen/forschung"
+    },
+    {
+      "url": "https://www.koeln.de/"
+    },
+    {
+      "url": "https://www.tagesschau.de/kultur"
+    },
+    {
+      "url": "https://www.bbc.com/culture/music"
+    },
+    {
+      "url": "https://taz.de/Kultur/Kuenste/!p4642/"
+    },
+    {
+      "url": "https://www.bbc.com/culture"
+    },
+    {
+      "url": "https://taz.de/Kultur/Netzkultur/!p4631/"
+    },
+    {
+      "url": "https://www.bbc.com/culture/film-tv"
+    },
+    {
+      "url": "https://hry.sme.sk/?ref=hlav"
+    },
+    {
+      "url": "https://www.radioeins.de/themen/comedy/"
+    }
+  ],
+  "settings": {
+    "poll_minutes": 15,
+    "max_posts": 300,
+    "initial_posts_per_source": 3,
+    "request_timeout_seconds": 20
+  }
+}
