@@ -1,5 +1,167 @@
 [
   {
+    "id": "7dc64f5ad5beee650779",
+    "title": "BBC Travel | Destinations | Australia and Pacific",
+    "url": "https://www.bbc.com/travel/destinations/australia-and-pacific",
+    "source": "BBC",
+    "date": "2026-11-29T20:08:03+00:00",
+    "summary": "BBC Travel brings you the latest articles and guides to Australia and Pacific",
+    "image": "https://ichef.bbci.co.uk/images/ic/raw/p0pk35zn.jpg"
+  },
+  {
+    "id": "3d2d02e9b3cfbf861bdc",
+    "title": "Walrus whiskers and frozen lily pads: Nine extraordinary images of nature in winter",
+    "url": "https://www.bbc.com/future/article/20261127-nine-extraordinary-images-of-nature-in-winter",
+    "source": "BBC",
+    "date": "2026-11-29T20:08:03+00:00",
+    "summary": "From a curious polar bear to alien-like slime moulds, see stunning images of the natural world gripped in ice, snow and frost.",
+    "image": "https://ychef.files.bbci.co.uk/624x351/p0pq7msr.jpg"
+  },
+  {
+    "id": "de2ce628e0ce9172d9cd",
+    "title": "The 20 best places to travel in 2027",
+    "url": "https://www.bbc.com/travel/article/20261111-the-20-best-places-to-travel-in-2027",
+    "source": "BBC",
+    "date": "2026-11-29T20:08:03+00:00",
+    "summary": "These 20 destinations chosen by BBC editors offer extraordinary experiences, new reasons to visit and different ways of seeing the world in 2027.",
+    "image": "https://ychef.files.bbci.co.uk/624x351/p0pnmcms.jpg"
+  },
+  {
+    "id": "18a862f6b23216fca6cb",
+    "title": "'Remember that right is always right' and other unwritten rules for visiting India",
+    "url": "https://www.bbc.com/travel/article/20261126-seven-unwritten-rules-for-visiting-india",
+    "source": "BBC",
+    "date": "2026-11-29T20:08:03+00:00",
+    "summary": "A head wobble doesn't always mean yes, and personal questions aren't necessarily rude. An Indian journalist explains the customs that can catch visitors off guard.",
+    "image": "https://ychef.files.bbci.co.uk/624x351/p0pq0rh7.jpg"
+  },
+  {
+    "id": "ad11692128aa0eeb3ec9",
+    "title": "Sheep, pita and tent-shaped homes: A stay in one of Bosnia and Herzegovina's last semi-nomadic villages",
+    "url": "https://www.bbc.com/travel/article/20261117-a-stay-in-one-of-bosnia-and-herzegovinas-last-semi-nomadic-villages",
+    "source": "BBC",
+    "date": "2026-11-29T20:08:03+00:00",
+    "summary": "High in the Balkans, the village of Lukomir offers a rare glimpse into a place with centuries-old stone homes and nomadic tribal traditions.",
+    "image": "https://ychef.files.bbci.co.uk/624x351/p0pnf5jw.jpg"
+  },
+  {
+    "id": "cd0f96bb718657eea796",
+    "title": "The surreal ski resort near the US's hottest city",
+    "url": "https://www.bbc.com/travel/article/20261117-the-surreal-ski-resort-near-the-uss-hottest-city",
+    "source": "BBC",
+    "date": "2026-11-29T20:08:03+00:00",
+    "summary": "The Arizona Snowbowl is set atop a volcano within sight of the Grand Canyon and Route 66 in a scorching state.",
+    "image": "https://ychef.files.bbci.co.uk/624x351/p0pp3lt0.jpg"
+  },
+  {
+    "id": "ba46584ded518563467e",
+    "title": "Google halts 'illegal construction' of Belgian AI data centre",
+    "url": "https://www.bbc.com/news/articles/c9m2jz4vnmreo",
+    "source": "BBC",
+    "date": "2026-11-29T20:08:03+00:00",
+    "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+    "image": "https://ichef.bbci.co.uk/news/1024/branded_news/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg"
+  },
+  {
+    "id": "c8e48b26b918dcdac46a",
+    "title": "Sanitär, Heizung, Klima",
+    "url": "https://www.koeln.de/branchen/sanitaer-heizung-klima/k/2360",
+    "source": "koeln.de",
+    "date": "2026-11-29T20:08:03+00:00",
+    "summary": "Hervorragende Übersicht auf dem offiziellen Stadtportal für Sanitär, Heizung, Klima Köln. 53 Einträge mit Infos, Öffnungszeiten, Bewertungen, Adressen und Stadtplan.",
+    "image": ""
+  },
+  {
+    "id": "00be9a7260516a80e9c1",
+    "title": "Stadtteil Grengel | koeln.de",
+    "url": "https://www.koeln.de/leben/stadtteile/grengel/",
+    "source": "koeln.de",
+    "date": "2026-11-29T20:08:03+00:00",
+    "summary": "Köln Grengel ist ein Stadtteil im Südosten von Köln, der den Konrad Adenauer-Flughafen beheimatet und gleichzeitig viele Naherholungsmöglichkeiten bietet.",
+    "image": "https://www.koeln.de/wp-content/uploads/2024/11/stadtteil-grengel-koeln-flughafen-imago91828191.jpg"
+  },
+  {
+    "id": "30798aa586e3416ff1e6",
+    "title": "Das sind die Wochenmärkte in Köln",
+    "url": "https://www.koeln.de/leben/ll/die-koelner-wochenmaerkte-im-ueberblick/",
+    "source": "koeln.de",
+    "date": "2026-11-29T20:08:03+00:00",
+    "summary": "Kölns Veedel hat viele Wochenmärkte zu bieten. Wir geben euch einen Überblick über die Wochenmärkte, Standorte und Öffnungszeiten in Köln.",
+    "image": "https://www.koeln.de/wp-content/uploads/2023/03/Wochenmarkt-AdobeStock_288058696.jpg"
+  },
+  {
+    "id": "462a286979fc0c0618e3",
+    "title": "K-pop giants Stray Kids join BTS in boycotting the 2027 Grammy Awards",
+    "url": "https://www.bbc.com/news/articles/c5398kkx27ewo",
+    "source": "BBC",
+    "date": "2026-11-29T20:08:03+00:00",
+    "summary": "Stray Kids become the second major act to withdraw from the Grammys over the new best Asian Pop award.",
+    "image": "https://ichef.bbci.co.uk/news/1024/branded_news/213a/live/03511bd0-be59-11f1-8828-9d9deece30a1.jpg"
+  },
+  {
+    "id": "ac01ff364834a5b58ef3",
+    "title": "Carly Rae Jepsen: How GTA 6 gave her song Run Away With Me a second life",
+    "url": "https://www.bbc.com/news/articles/cq3dgp88p744o",
+    "source": "BBC",
+    "date": "2026-11-29T20:08:03+00:00",
+    "summary": "The Call Me Maybe star returns to the UK Top 40 as her single Run Away With Me gets a GTA VI boost.",
+    "image": "https://ichef.bbci.co.uk/news/1024/branded_news/f840/live/b254cec0-e9b9-11f1-8d2a-f5d2aabc11cb.jpg"
+  },
+  {
+    "id": "560b63cbfefdcdf23e91",
+    "title": "Falmouth students hope to 'keep momentum going' with Cornish film",
+    "url": "https://www.bbc.com/news/articles/cm79284yxdjeo",
+    "source": "BBC",
+    "date": "2026-11-29T20:08:03+00:00",
+    "summary": "The 22-minute short has been submitted to a number of Bafta-qualifying film festivals.",
+    "image": "https://ichef.bbci.co.uk/news/1024/branded_news/f687/live/a34aa7f0-e596-11f1-9ccc-ff5a88abcfc6.jpg"
+  },
+  {
+    "id": "5279d5571dcd2550d8b5",
+    "title": "Politik & Gesellschaft",
+    "url": "https://www.radioeins.de/themen/politik_wirtschaft/",
+    "source": "radioeins",
+    "date": "2026-11-29T20:08:03+00:00",
+    "summary": "",
+    "image": "https://www.radioeins.de/content/dam/rbb/rad/image_bilder/Relaunch2022/politik_gesellschaft_16_9.png.png/size=708x398.png"
+  },
+  {
+    "id": "1ece0eec6c0004f6879b",
+    "title": "Kommentare & Kolumnen",
+    "url": "https://www.radioeins.de/themen/kommentare_kolumnen/",
+    "source": "radioeins",
+    "date": "2026-11-29T20:08:03+00:00",
+    "summary": "Auf radioeins bekommen Sie einen kompetenten und ganz und gar subjektiven Blick auf die wichtigen Ereignisse unserer Zeit.",
+    "image": "https://www.radioeins.de/content/dam/rbb/rad/image_bilder/Relaunch2022/kolumnen_kommentare_16_9.png.png/size=708x398.png"
+  },
+  {
+    "id": "e4c6db912115f8711d6e",
+    "title": "Wir machen 100!",
+    "url": "https://www.radioeins.de/musik/top_100/",
+    "source": "radioeins",
+    "date": "2026-11-29T20:08:03+00:00",
+    "summary": "Seit 2017 stehen die Sommersonntage in der Ferienzeit ganz im Zeichen unserer Top 100-Charts! Zusammengestellt von einer erlesenen Jury, bestehend aus über 100 Frauen und Männern aus allen Bereichen der Musikszene, deren persönliche Top 10-Listen die Grundlage der Top 100-Charts auf radioeins bilden.",
+    "image": "https://www.radioeins.de/content/dam/rbb/rad/bilder0/202207/liste_der-listen_16_9.png.png/size=708x398.png"
+  },
+  {
+    "id": "ce1e3a428f11a97f4e99",
+    "title": "Stars in der zweiten Reihe",
+    "url": "https://www.radioeins.de/programm/sendungen/der_schoene_morgen/dr_pop/stars-in-der-zweiten-reihe.html",
+    "source": "radioeins",
+    "date": "2026-11-29T20:08:03+00:00",
+    "summary": "Große Hits mit überraschenden Stimmen im Hintergrund. Von \"Can You Feel the Love Tonight\" über \"I Won’t Back Down\" und \"All Night Long\" bis zu \"Money for Nothing\", das sogar GTA 6 musikalisch inspirierte.",
+    "image": "https://www.radioeins.de/content/dam/rbb/rad/image_bilder/Podcast21/r1_Podcast_Pops_1_1.jpg.jpg/rendition=r1_Podcast_Pops_16_9.jpg/size=708x398.jpg"
+  },
+  {
+    "id": "606c5a2a9516b51b2a40",
+    "title": "Klimakonferenz in Antalya",
+    "url": "https://www.radioeins.de/programm/sendungen/der_schoene_morgen/einfach_schroeder/klimakonferenz-in-antalya.html",
+    "source": "radioeins",
+    "date": "2026-11-29T20:08:03+00:00",
+    "summary": "Florian Schroeder über den Klimagipfel in Antalya als ehrliche Politiker-Pauschalreise: All-inclusive für Phrasen, null Fortschritt fürs Klima.",
+    "image": "https://www.radioeins.de/content/dam/rbb/rad/image_bilder/Podcast21/r1_Podcast_Schroeder_1_1.jpg.jpg/rendition=r1_Podcast_Schroeder_16_9.jpg/size=708x398.jpg"
+  },
+  {
     "id": "63c9b290f30a84dce7d3",
     "title": "BBC Earth | Sustainable Business",
     "url": "https://www.bbc.com/future-planet/sustainable-business",
@@ -99,6 +261,15 @@
     "image": "https://img.aktuality.sk/foto/pocasie/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/ZRnktkpTURBXy81MmI5MDM2OTI2NDIxMmJjZDE1OWI1OGRhYzNiMDJlYS5qcGeSlQMAJ80E5s0CwZUCzQfQAMLD?st=9VhXLbtbj-7NDbjOLZyclFaADfcIyveroBLzZJMuoHs&ts=1795906800&e=0"
   },
   {
+    "id": "88fbbfb4a64a95714ca8",
+    "title": "Comeback von Johnny Depp mit „Ebenezer“: Die Rolle, die er verdient",
+    "url": "https://taz.de/Comeback-von-Johnny-Depp-mit-Ebenezer/!6233018/",
+    "source": "taz",
+    "date": "2026-11-29T19:06:00+00:00",
+    "summary": "Online empören sich Feministinnen darüber, dass Johnny Depp wieder eine große Kinorolle bekommt. Dabei gibt seine Scrooge-Verkörperung Anlass zum Feiern. mehr...",
+    "image": "https://taz.de/picture/8885993/948/Johnny-Depp-Ebenezer.jpeg"
+  },
+  {
     "id": "1580edb8a60c02c0f9bc",
     "title": "Pussy Riot im Interview: „Was in Russland passiert, kann sich überall wiederholen“",
     "url": "https://taz.de/Pussy-Riot-im-Interview/!6234057/",
@@ -108,6 +279,33 @@
     "image": "https://taz.de/picture/8893063/948/42665989.jpeg"
   },
   {
+    "id": "3a2efc71c1bd9e27358a",
+    "title": "Streit um die Falklandinseln: Wer hat Anspruch auf die Rohstoffe der Malwinen?",
+    "url": "https://taz.de/Streit-um-die-Falklandinseln/!6234065/",
+    "source": "taz",
+    "date": "2026-11-29T19:04:00+00:00",
+    "summary": "Argentinien scheitert vor dem Seegerichtshof mit einer Klage gegen ein britisches Ölprojekt vor den Falklandinseln. Und doch freut sich die Milei-Regierung. mehr...",
+    "image": "https://taz.de/picture/8893094/948/41985250.jpeg"
+  },
+  {
+    "id": "34a2a8bb06dc71b37799",
+    "title": "Baltische Staaten: Der Weg von Russlands „Blutgetreide“",
+    "url": "https://taz.de/Baltische-Staaten/!6233996/",
+    "source": "taz",
+    "date": "2026-11-29T19:04:00+00:00",
+    "summary": "Russland exportiert immer mehr Getreide über den Transitweg der baltischen Staaten. Die wollen diesen Handel jetzt allerdings strenger kontrollieren. mehr...",
+    "image": "https://taz.de/picture/8892684/948/30154849.jpeg"
+  },
+  {
+    "id": "734b5b5ad6a5f923e9f2",
+    "title": "Landtag von Sachsen-Anhalt: Die Linke will für Neuwahl stimmen",
+    "url": "https://taz.de/Landtag-von-Sachsen-Anhalt/!6234095/",
+    "source": "taz",
+    "date": "2026-11-29T19:03:00+00:00",
+    "summary": "Bevor Ulrich Siegmund Ministerpräsident wird, will die Linke lieber Neuwahlen. Bisher hat daran nur eine weitere Partei Interesse geäußert: die AfD. mehr...",
+    "image": "https://taz.de/picture/8893216/948/42661026.jpeg"
+  },
+  {
     "id": "b97b257d3177d2028dc6",
     "title": "Ženy, ktoré sa nenarodili ako matky? Alebo preťaženie: Priala by som si, aby téma materstva nebola tabuizovaná, hovorí klinická psychologička",
     "url": "https://www.aktuality.sk/clanok/xD9qFeq/zeny-ktore-sa-nenarodili-ako-matky-priala-by-som-si-aby-tema-materstva-nebola-tabuizovana-vysvetluje-klinicka-psychologicka/",
@@ -115,6 +313,15 @@
     "date": "2026-11-29T19:02:30+00:00",
     "summary": "Presvedčenia o materstve sú ovplyvnené niekoľkými faktormi, ako sú stereotypy reprodukcie verzus produktivity, očakávané pozitívne pocity z materstva a snaha byť celý čas dokonalou matkou, akú spoločnosť zobrazuje, t. j. milujúcou a obetavou matkou… Viac vysvetľuje klinická psychologička.",
     "image": "https://img.aktuality.sk/foto/zeny-ktore-sa-nenarodili-ako-matky-priala-by-som-si-aby-tema-materstva-nebola-tabuizovana-vysvetluje-klinicka-psychologicka/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/iBIktkpTURBXy8yZDI0ZDM1ZjdhNjcxYmFlYzczNjVkNDgyM2E0MWE3MC5qcGeSlQMBFs0H_s0EgJUCzQfQAMLD?st=IqDv3jC21LIEl3GZ1tabh5lFyIFliqthmyDSSFDd7z4&ts=1795906800&e=0"
+  },
+  {
+    "id": "e96a5a01a1cd715b9ab3",
+    "title": "Kommentare über weibliche Körper: Error 404 – Frauenkörper nicht verfügbar",
+    "url": "https://taz.de/Kommentare-ueber-weibliche-Koerper/!6233525/",
+    "source": "taz",
+    "date": "2026-11-29T19:02:00+00:00",
+    "summary": "Weibliche Körper werden ständig bewertet. Auch vermeintliche Komplimente machen Frauen zu Konkurrentinnen. Es ist Zeit, neue Spielregeln zu erfinden. mehr...",
+    "image": "https://taz.de/picture/8888998/948/Frauen-Koerper-Kolumne.jpeg"
   },
   {
     "id": "1282520519a1fdd67604",
@@ -153,6 +360,15 @@
     "image": "https://www.ta3.com/cdn/2026/11/29/1418549/16x9-big/taliansko-bobcek.jpg?v=59211"
   },
   {
+    "id": "caec2f26704b2759af50",
+    "title": "Tieto jedlá by ste na raňajky nemali jesť každý deň",
+    "url": "https://www.aktuality.sk/clanok/bo3IQkO/ranajkove-klasiky-ktore-by-ste-mali-jest-radsej-len-obcas/",
+    "source": "Aktuality",
+    "date": "2026-11-29T17:30:00+00:00",
+    "summary": "Raňajkové chute sa výrazne líšia: zatiaľ čo niekto uprednostňuje sladké jedlo, iný má po prebudení chuť skôr na niečo slané. Poradíme vám, ktorým potravinám sa ráno radšej vyhnúť.",
+    "image": "https://img.aktuality.sk/foto/oblubene-ranajky-s-ktorymi-by-ste-to-nemali-prehanat/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/MsnktkpTURBXy9jNWE2ZDQwZTNiMzZiODIwNDlmMWIyYWU5ZTc0OGQyNy5qcGeSlQMAVM0E5s0CwZUCzQfQAMLD?st=XCQGiWxZF15upNKrX-Mkp1BsZFW7quUZsisKUBRi2vU&ts=1795906800&e=0"
+  },
+  {
     "id": "28e1a0e567b044a13dc4",
     "title": "Šutaj Eštok ľutuje, že priviedol Migaľa do politiky. Ten mu odpovedal zoznamom káuz Hlasu",
     "url": "https://www.ta3.com/politika/clanok/1085259/sutaj-estok-lutuje-ze-priviedol-migala-do-politiky-ten-mu-odpovedal-zoznamom-kauz-hlasu",
@@ -160,6 +376,51 @@
     "date": "2026-11-29T16:45:22+00:00",
     "summary": "Predseda Hlasu v relácii ta3 V politike povedal, že Migaľ si nezaslúži ďalšiu pozornosť.",
     "image": "https://www.ta3.com/cdn/2026/11/29/1418547/16x9-big/sutaj-estok-migal.jpg?v=54041"
+  },
+  {
+    "id": "43243313c57864bcdd44",
+    "title": "Svetoznáme oratórium Proces Pelicot sa predstavilo aj na Slovensku v bratislavskom Divadle P. O. Hviezdoslava",
+    "url": "https://www.aktuality.sk/clanok/i3bBh2a/svetozname-oratorium-proces-pelicot-sa-predstavilo-aj-na-slovensku-v-bratislavskom-divadle-p-o-hviezdoslava/",
+    "source": "Aktuality",
+    "date": "2026-11-29T16:34:01+00:00",
+    "summary": "V stredu 25. novembra 2026 mal na javisku Divadla P. O. Hviezdoslava slovenskú premiéru medzinárodný projekt – scénické oratórium Proces Pelicot. Išlo o jednorazové uvedenie inscenácie, ktorá cez známy prípad Gisèle Pelicot poukazuje na problematiku násilia páchaného na ženách. Po Viedni, Avignone, Lisabone, Belehrade, Štokholme, Varšave, Paríži, New Yorku, Miláne či Prahe sa Bratislava pridala k mestám, kde dvojica európskych tvorcov Milo Rau a Servane Dècle uviedli oratórium Proces Pelicot v m",
+    "image": "https://img.aktuality.sk/foto/scenicke-oratorium-proces-pelicot/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/wv-ktkpTURBXy8wODFhNjg2NDg4ODM2ZGE2MzczZWIzMmU2YTA1ZDkzNC5qcGeSlQMAS80JYM0FRpUCzQfQAMLD?st=OqYg7mqrMG_XybZOOol5M1pXJVVA_Q75Xr9pHtEoLlA&ts=1795906800&e=0"
+  },
+  {
+    "id": "3199530c6ea0085a2485",
+    "title": "Takto sa robí proruská propaganda. Pod maskou politického realizmu a snahy o mier (komentár Petra Weissa)",
+    "url": "https://www.aktuality.sk/clanok/Me1IKkh/takto-sa-robi-proruska-propaganda-pod-maskou-politickeho-realizmu-a-snahy-o-mier-komentar-petra-weissa/",
+    "source": "Aktuality",
+    "date": "2026-11-29T16:00:00+00:00",
+    "summary": "Diskusia o nákladoch na pomoc Ukrajine či o rizikách eskalácie je legitímna. Ale prečo má byť sprevádzaná ponižovaním napadnutého národa a prejavmi obdivu k politikovi, ktorý vojnu rozpútal?",
+    "image": "https://img.aktuality.sk/foto/vladimir-putin-a-donald-trump-na-tlacovej-konferencii-v-anchorage/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/PZVktkpTURBXy81NjBjNzQ0ZDkzYzZhOGY0YzkzNGMyYjYxODNlYTY2OC5qcGeSlQMAzN7NGWTNDkiVAs0H0ADCww?st=awm9aYi0mIw3k2TxA1NVJNbxPfeYt8qMgW_Gd12oblM&ts=1795906800&e=0"
+  },
+  {
+    "id": "c29bada3b7a49d88a5a0",
+    "title": "Ako sa delia zisky z vojny a kam miznú peniaze štátu? Štátna zbrojovka stopla kontrolu NKÚ",
+    "url": "https://www.aktuality.sk/clanok/dq2VK5q/nku-nevie-povedat-ci-sa-v-statnej-zbrojovke-dmd-group-netuneluje-co-skryva-robert-kalinak/",
+    "source": "Aktuality",
+    "date": "2026-11-29T16:00:00+00:00",
+    "summary": "„Niekto si myslí, že je kráľom kráľov len preto, že zastáva funkciu v štátnej spoločnosti.“ Predseda NKÚ Bez obalu opisuje, ako štátny zbrojársky holding DMD Group blokoval kontrolu štátnych kontrolórov. V hre sú obavy z tunelovania verejného majetku a snahy vyvádzať zisky štátu do nekontrolovateľných a účelovo zakladaných schém. “Ak by nemali čo tajiť, nemali by problém s výkonom kontroly. Ak niekto koná v rozpore so zákonnosťou, snaží sa to utajiť,“ pripomína Ľubomír Andrassy.",
+    "image": "https://img.aktuality.sk/foto/robert-kalinak/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/KCvktkpTURBXy9mNWY2ZGQ0NWIyMDQzNTFmNjQzMjIxODAyMWQ1NmE5Zi5qcGeSlQMAfc0PoM0IypUCzQfQAMLD?st=feb8kG0mqs11B4AGzGH1pfYX6Zo_l7ttuRnOIe6OlkE&ts=1795906800&e=0"
+  },
+  {
+    "id": "dd232e54251953c08e63",
+    "title": "Najhoršia epidémia eboly v histórii Konga zabíja tisíce ľudí. Vakcína stále chýba",
+    "url": "https://www.aktuality.sk/clanok/DrXxaJn/ebola-si-v-kongu-vyziadala-uz-viac-ako-6000-obeti-epidemia-sa-siri-rychlejsie-nez-ju-dokazu-zastavit/",
+    "source": "Aktuality",
+    "date": "2026-11-29T15:50:57+00:00",
+    "summary": "V krajine evidujú viac ako 12-tisíc potvrdených prípadov nákazy. Boj proti epidémii komplikujú nedostatok financií, bezpečnostná situácia aj nedôvera voči zdravotníkom.",
+    "image": "https://img.aktuality.sk/foto/zdravotnicki-pracovnici-a-humanitarni-pracovnici-v-prvej-linii-boja-proti-ebole-cakaju-na-ockovanie-v-konzskej-demokratickej-republike/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/_wQktkpTURBXy9lN2NiMzg3MTkxMjVkZTJhZjUxMTVlNTIyMjdhZGVjMS5qcGeSlQMAec0SAM0KIJUCzQfQAMLD?st=OZypXmfNaDNIbwmJLBajO1kZdPU1T4XdL7anl7WOmq8&ts=1795906800&e=0"
+  },
+  {
+    "id": "ca0a17df1f875a09a17a",
+    "title": "Erik Kaliňák: Nápad zrušiť voľbu poštou bol môj, nie Ficov. Študentom odkazuje, nech sa prídu pozrieť domov",
+    "url": "https://www.ta3.com/politika/clanok/1085247/erik-kalinak-napad-zrusit-volbu-postou-bol-moj-nie-ficov-studentom-odkazuje-nech-sa-pridu-pozriet-domov",
+    "source": "TA3",
+    "date": "2026-11-29T14:29:04+00:00",
+    "summary": "Beata Jurík z PS namieta, že zmena mnohých oberie o možnosť voliť.",
+    "image": "https://www.ta3.com/cdn/2024/06/10/1064063/16x9-big/erik-kalinak.jpg?v=19388"
   },
   {
     "id": "b5a9ce36e95c996c68be",
@@ -216,6 +477,24 @@
     "image": "https://doma.aktuality.sk/wp-content/uploads/2026/11/byt-v-Banskej-Bystrici.jpg"
   },
   {
+    "id": "5c1284f350e5e78fab02",
+    "title": "Veľká predvianočná súťaž o hodnotné a praktické darčeky - Doma.sk",
+    "url": "https://doma.aktuality.sk/diy-a-inspiracia/velka-predvianocna-sutaz-o-hodnotne-a-prakticke-darceky/",
+    "source": "Aktuality Doma",
+    "date": "2026-11-27T04:39:32+00:00",
+    "summary": "Pripravili sme pre vás veľkú vianočnú súťaž nielen o darčeky pod stromček. Stačí, ak správne odpoviete na súťažnú otázku, a budete zaradení do žrebovania o užitočné a nádherné darčeky.",
+    "image": "https://doma.aktuality.sk/wp-content/uploads/2026/11/vianocna-sutaz-1.jpg"
+  },
+  {
+    "id": "bc3e786da21e1cdf9707",
+    "title": "Kúrite celý deň alebo vypínate radiátory? Čo sa javí ako efektívnejšie a úspornejšie vás asi prekvapí",
+    "url": "https://doma.aktuality.sk/technika/kurite-cely-den-alebo-radiatory-vypinate-co-sa-javi-ako-efektivnejsie-a-uspornejsie/",
+    "source": "Aktuality Doma",
+    "date": "2026-11-26T23:16:32+00:00",
+    "summary": "V mnohých domácnostiach sa rieši otázka, ako vykurovať čo najúspornejšie. Niekto necháva kúrenie nastavené na rovnakú teplotu celý deň, iný ho pred odchodom do práce tlmí alebo vypína. Ktorý spôsob je však výhodnejší a ako nastaviť kúrenie, aby sme zbytočne neplatili viac?",
+    "image": "https://doma.aktuality.sk/wp-content/uploads/2026/11/peniaze-a-kurenie.jpg"
+  },
+  {
     "id": "971379801683b9da5e1e",
     "title": "Deutsche Firmen forschen an Technik für Waffendepots im Weltraum",
     "url": "https://www.tagesschau.de/wissen/waffendepots-orbit-100.html",
@@ -243,6 +522,24 @@
     "image": "https://images.tagesschau.de/image/9b19d595-4f81-4faa-afa8-da07ce146ae8/AAABohNpmOQ/AAABnSSvrFg/16x9-big/didymos-asteroid-100.jpg?width=1920"
   },
   {
+    "id": "ab421d5f3c55f9f56cfb",
+    "title": "Theaterstück in Berlin: Wenn Spätis verschwinden",
+    "url": "https://www.tagesschau.de/kultur/paradies-spaeti-100.html",
+    "source": "tagesschau",
+    "date": "2026-11-25T05:12:39+00:00",
+    "summary": "Immer öfter müssen Spätis oder Kneipen schließen. Dabei sind sie essenziell für den sozialen Zusammenhalt. Was dieser Verlust für die Gesellschaft bedeutet, hinterfragen ein Bühnenstück und ein Soziologe. Von Regine Bruckmann.",
+    "image": "https://images.tagesschau.de/image/b045eca2-f2f3-42d9-b870-fc6d4db6d910/AAABog4M_wE/AAABnSSvrFg/16x9-big/theater-spaeti-paradies-100.jpg?width=1920"
+  },
+  {
+    "id": "178e989bcb1c912f12c7",
+    "title": "35. Todestag von Freddie Mercury: Eine unsterbliche Stimme",
+    "url": "https://www.tagesschau.de/kultur/freddie-mercury-todestag-100.html",
+    "source": "tagesschau",
+    "date": "2026-11-24T16:52:38+00:00",
+    "summary": "Queen-Sänger Freddie Mercury ist seit 35 Jahren tot - aber immer noch da. Was macht den Sänger bis heute so erfolgreich? Von Christoph Ohrem.",
+    "image": "https://images.tagesschau.de/image/73314e16-6ecc-470b-8763-d4ed0faaad5a/AAABog5STI0/AAABnSSvrFg/16x9-big/mercury-104.jpg?width=1920"
+  },
+  {
     "id": "ab1bc69c22db6e919541",
     "title": "Drei Supermonde in Folge: Was macht einen Mond super?",
     "url": "https://www.tagesschau.de/wissen/weltraum/drei-supermonde-hintereinander-100.html",
@@ -250,6 +547,33 @@
     "date": "2026-11-24T12:55:34+00:00",
     "summary": "Heute geht es los: Bei drei Vollmonden - im November, Dezember und Januar - wird der Mond der Erde besonders nahe sein. Das macht sie zu sogenannten Supermonden. Was genau steckt dahinter? Von Heike Westram.",
     "image": "https://images.tagesschau.de/image/9bf436b6-c149-4ada-8b0a-810c336c5283/AAABog0dhTk/AAABnSSvrFg/16x9-big/supermond-220.jpg?width=1920"
+  },
+  {
+    "id": "f61710104c24e54b0edd",
+    "title": "Deutsche Dokumentarfilmer gewinnen Internationalen Emmy",
+    "url": "https://www.tagesschau.de/kultur/internationaler-emmy-mrf-ard-100.html",
+    "source": "tagesschau",
+    "date": "2026-11-24T03:23:18+00:00",
+    "summary": "Eine Mischung aus True Crime und Roadmovie: Für ihre ARD-Dokumentation \"Der talentierte Mr. F.\" über einen Film-Dieb haben deutsche Filmemacher den Internationalen Emmy verliehen bekommen.",
+    "image": "https://images.tagesschau.de/image/faf62676-101c-4d6e-869d-8bc19103aee1/AAABogtZmiI/AAABnSSvrFg/16x9-big/internationaler-emmy-mrf-100.jpg?width=1920"
+  },
+  {
+    "id": "2b181fcd782d57988690",
+    "title": "Wie der Klimawandel den Winterschlaf der Tiere verändert",
+    "url": "https://www.tagesschau.de/wissen/winterschlaf-klimawandel-tiere-100.html",
+    "source": "tagesschau",
+    "date": "2026-11-23T19:07:13+00:00",
+    "summary": "Ungewöhnlich warme Winter, trockene Sommer - das hat auch Folgen für den Winterschlaf der Tiere. Igel, Siebenschläfer und Fledermäuse entwickeln dabei ganz unterschiedliche Strategien. Von Stefanie Peyk.",
+    "image": "https://images.tagesschau.de/image/1024be9f-ce87-465f-a45b-ae37c127af23/AAABogjWvDk/AAABnSSvrFg/16x9-big/wasserfledermaus-106.jpg?width=1920"
+  },
+  {
+    "id": "5902007e4955ac571305",
+    "title": "KI-Pioniere streiten über die Risiken",
+    "url": "https://www.tagesschau.de/wissen/ki-letzte-erfindung-der-menschheit-100.html",
+    "source": "tagesschau",
+    "date": "2026-11-23T14:42:41+00:00",
+    "summary": "Wie groß sind die Gefahren Künstlicher Intelligenz? Eine neue ARD-Dokumentation zeigt, wie gegensätzlich die Positionen von KI-Experten sind - auch bei Wissenschaftlern, die der Technologie den Weg bereitet haben. Von Philipp Grüll.",
+    "image": "https://images.tagesschau.de/image/42779e62-4ac3-4a48-bc64-0305761af955/AAABogg7-H8/AAABnSSvrFg/16x9-big/ki-392.jpg?width=1920"
   },
   {
     "id": "8a51bf2328032102390f",
@@ -270,6 +594,24 @@
     "image": "https://images.tagesschau.de/image/0f0e8b4e-d884-4b6e-b9b7-7928a016f4c0/AAABof8F-Zo/AAABnSSvrFg/16x9-big/primzahlen-102.jpg?width=1920"
   },
   {
+    "id": "288fba200f0acaae00a4",
+    "title": "Sonde \"BepiColombo\" erreicht Merkur-Umlaufbahn",
+    "url": "https://www.tagesschau.de/wissen/weltraum/merkur-sonde-esa-100.html",
+    "source": "tagesschau",
+    "date": "2026-11-22T07:53:29+00:00",
+    "summary": "Zehn Milliarden Kilometer hat \"BepiColombo\" zurückgelegt und ist endlich am Ziel angekommen: dem Merkur. Jetzt beginnt die eigentliche Arbeit der 1,7 Milliarden Euro teuren europäisch-japanischen Weltraummission.",
+    "image": "https://images.tagesschau.de/image/13ec5600-cd7e-480c-a414-135a4f4f8877/AAABogI-8Es/AAABnSSvrFg/16x9-big/bepicolombo-104.jpg?width=1920"
+  },
+  {
+    "id": "43053484159f57837c5c",
+    "title": "Happy Birthday \"Rocky\" - Philadelphia feiert 50 Jahre Italian Stallion",
+    "url": "https://www.tagesschau.de/kultur/50-jahre-rocky-100.html",
+    "source": "tagesschau",
+    "date": "2026-11-21T06:45:37+00:00",
+    "summary": "50 Jahre ist es her, dass ein Low-Budget-Film mit einem unbekannten Darsteller in die Kinos kam. Das Boxer-Drama \"Rocky\" machte Sylvester Stallone zum Weltstar. Die Stadt Philadelphia feiert nun ihren fiktiven Sohn. Von T. Börgers und D. Konrad.",
+    "image": "https://images.tagesschau.de/image/5c355dce-07dd-414f-91af-c0afd97d8edb/AAABofzl2Ps/AAABnSSvrFg/16x9-big/sendungsbild-1829876.jpg?width=1920"
+  },
+  {
     "id": "58657cf33a34fc419d0a",
     "title": "Warum die Jugend der Gen Z im Dauerkrisenmodus steckt",
     "url": "https://www.tagesschau.de/wissen/forschung/jugendliche-in-der-dauerkrise-100.html",
@@ -279,6 +621,96 @@
     "image": "https://images.tagesschau.de/image/a5e5ea97-886a-406c-bbd2-8621dc969149/AAABofgQRSk/AAABnSSvrFg/16x9-big/schild-zukunftsangst-100.jpg?width=1920"
   },
   {
+    "id": "87de92044d51aa0036b1",
+    "title": "190,4 Millionen Dollar: Teuerstes van-Gogh-Gemälde verkauft",
+    "url": "https://www.tagesschau.de/kultur/van-gogh-bluehende-kastanienbaeume-100.html",
+    "source": "tagesschau",
+    "date": "2026-11-19T07:48:33+00:00",
+    "summary": "So viel Geld hat noch nie jemand für ein Gemälde von van Gogh gezahlt: 190,4 Millionen US-Dollar. Dafür wechselte das Bild \"Blühende Kastanienbäume\" den Besitzer - nach einem zähen Konflikt um dessen Geschichte in der NS-Zeit.",
+    "image": "https://images.tagesschau.de/image/073a39b9-8203-4705-9581-c8c677eda3e2/AAABofKLgJc/AAABnSSvrFg/16x9-big/gemaelde-van-gogh-106.jpg?width=1920"
+  },
+  {
+    "id": "2196a6b741a46cf543fc",
+    "title": "Team aus Karlsruhe erhält Zukunftspreis für Mikrochip-Forschung",
+    "url": "https://www.tagesschau.de/wissen/forschung/zukunftspreis-110.html",
+    "source": "tagesschau",
+    "date": "2026-11-18T19:44:46+00:00",
+    "summary": "Mit dem Deutschen Zukunftspreis des Bundespräsidenten soll besonders innovative Forschung ausgezeichnet werden. Dieses Jahr geht er an ein Forscher-Team, dessen Technik den Einsatz von lichtleitenden Mikrochips, die Daten schneller und energieeffizienter übertragen können, wesentlich einfacher macht.",
+    "image": "https://images.tagesschau.de/image/0f01818e-9276-4c62-85d0-fe32a5d49eb6/AAABofAwtGU/AAABnSSvrFg/16x9-big/zukunftspreis-112.jpg?width=1920"
+  },
+  {
+    "id": "ecadf8582c60d1f41a87",
+    "title": "Studie: Diese Themen machen Kindern und Jugendlichen Angst",
+    "url": "https://www.tagesschau.de/wissen/copsy-studie-2026-100.html",
+    "source": "tagesschau",
+    "date": "2026-11-18T15:06:36+00:00",
+    "summary": "Kriege, Wirtschaftskrisen, Wohnungsnot: Viele Jugendliche sorgen sich um ihre Zukunft. Das zeigt die neue COPSY-Studie. Ob Kinder dauerhaft psychisch belastet sind, hängt aber von etwas anderem ab. Von Melanie Stinn.",
+    "image": "https://images.tagesschau.de/image/e2362d35-115b-44f3-9bab-d3530cc30338/AAABoe8UX20/AAABnSSvrFg/16x9-big/jugendliche-238.jpg?width=1920"
+  },
+  {
+    "id": "f58c7728744a0866038c",
+    "title": "Dom, v ktorom stavili na silu farieb a vzorov. Nečakajte divočinu, ale útulné rodinné zázemie - Doma.sk",
+    "url": "https://doma.aktuality.sk/interier/dom-v-ktorom-stavili-na-silu-farieb-a-vzorov-necakajte-divocinu-ale-utulne-rodinne-zazemie/",
+    "source": "Aktuality Doma",
+    "date": "2026-11-08T23:12:44+00:00",
+    "summary": "Dizajnérka Sophie Garland je známa vďaka svojmu radostnému prístupu k bývaniu. S vycibreným citom pre farby, textúry a nadčasové detaily vytvára interiéry, ktoré pôsobia viacvrstvovo, osobne a príťažlivo.",
+    "image": "https://doma.aktuality.sk/wp-content/uploads/2026/10/3-Westwing-navsteva-Sophie-Garland.jpg"
+  },
+  {
+    "id": "10f07daf825fae89c686",
+    "title": "Chalupa, ktorá je viac ako stavba. Interiér vznikal s láskou a je spomienkou na milovanú manželku",
+    "url": "https://doma.aktuality.sk/interier/chalupa-ktora-je-viac-ako-stavba-interier-vznikal-s-laskou-a-je-spomienkou-na-milovanu-manzelku/",
+    "source": "Aktuality Doma",
+    "date": "2026-11-01T23:21:16+00:00",
+    "summary": "Keď Jiří otvorí okno smerom do záhrady a do chalupy vstúpia ranný vzduch, spev vtákov a slnečné lúče, nie je to len o bývaní. Je to o spomienkach, láske a o tom, že niektorí ľudia z našich životov nikdy celkom neodídu.",
+    "image": "https://doma.aktuality.sk/wp-content/uploads/2026/10/14-chalupa-Horni-Dunajovice.jpg"
+  },
+  {
+    "id": "00b85aa137813fd9df97",
+    "title": "Jednoizbák ako lusk! Malá plocha zastáva až 6 rôznych funkcií, no klaustrofóbia tu nehrozí - Doma.sk",
+    "url": "https://doma.aktuality.sk/interier/jednoizbak-ako-lusk-mala-plocha-zastava-az-6-roznych-funkcii-no-klaustrofobia-tu-nehrozi/",
+    "source": "Aktuality Doma",
+    "date": "2026-10-23T05:12:16+00:00",
+    "summary": "Starší jednoizbový byt v obľúbenej štvrti prešiel kompletnou rekonštrukciou. Pod vedením dizajnérky sa zmenil na elegantné, nadčasové a dokonale zladené útočisko, ktoré v sebe spája šesť rôznych funkcií. Veď sa pozrite!",
+    "image": "https://doma.aktuality.sk/wp-content/uploads/2026/10/maly-byt-Banska-Bystrica.jpg"
+  },
+  {
+    "id": "1c9c3b08b026ddc09e4f",
+    "title": "Grundlegendes Konzept entdeckt - Chemie-Nobelpreis für Japaner und Franzosen",
+    "url": "https://www.tagesschau.de/wissen/forschung/chemie-nobelpreis-kagan-soai-100.html",
+    "source": "tagesschau",
+    "date": "2026-10-07T14:49:24+00:00",
+    "summary": "Die Forscher Henri Kagan und Kenso Soai haben ein grundlegendes Konzept der organischen Chemie entdeckt. Ihre Ergebnisse sind auch für die Entwicklung von Medikamenten wichtig. Von Veronika Simon.",
+    "image": "https://images.tagesschau.de/image/a8136cf3-2dcf-429c-8e50-17585dfa0791/AAABoRa1WCo/AAABnSSvrFg/16x9-big/nobelpreis-chemie-208.jpg?width=1920"
+  },
+  {
+    "id": "f2d829ab591e7d939d70",
+    "title": "Chemie-Nobelpreis geht an Franzosen Kagan und Japaner Soai",
+    "url": "https://www.tagesschau.de/wissen/forschung/chemie-nobelpreis-fuer-kagan-und-soai-100.html",
+    "source": "tagesschau",
+    "date": "2026-10-07T11:52:14+00:00",
+    "summary": "Der Nobelpreis für Chemie geht an den 1930 geborenen Franzosen Henri B. Kagan und den Japaner Kenso Soai. Sie werden für Entdeckungen ausgezeichnet, die etwa bei der Herstellung von Arzneimitteln entscheidend seien.",
+    "image": "https://images.tagesschau.de/image/e79d3b82-31d4-4fb2-96aa-fd4e97f2c98b/AAABoRXUGvI/AAABnSSvrFg/16x9-big/kagan-soai-100.jpg?width=1920"
+  },
+  {
+    "id": "a8634edceabccd0c6487",
+    "title": "Nobelpreisträger Hegemann in den tagesthemen: \"Ich bin natürlich überwältigt\"",
+    "url": "https://www.tagesschau.de/wissen/forschung/tagesthemen-interview-hegemann-100.html",
+    "source": "tagesschau",
+    "date": "2026-10-05T19:37:30+00:00",
+    "summary": "Der Algenforscher Peter Hegemann hat Grund zum Feiern: Gemeinsam mit zwei weiteren Forschern erhält er den Medizin-Nobelpreis. In den tagesthemen berichtet er vom Nutzen der Optogenetik - und fordert mehr Mut von der Politik.",
+    "image": "https://images.tagesschau.de/image/176416f8-b094-4994-bfba-48f2a6bf69fe/AAABoQ1HuBM/AAABnSSvrFg/16x9-big/hegemann-110.jpg?width=1920"
+  },
+  {
+    "id": "d6184963ad1862667686",
+    "title": "Medizin-Nobelpreis für Optogenetik-Forscher aus Deutschland und USA",
+    "url": "https://www.tagesschau.de/wissen/forschung/medizin-nobelpreis-optogenetik-100.html",
+    "source": "tagesschau",
+    "date": "2026-10-05T12:27:25+00:00",
+    "summary": "Ein Berliner, ein Würzburger und ein US-Amerikaner erhalten den Medizin-Nobelpreis. Peter Hegemann, Georg Nagel und Karl Deisseroth teilen sich die Auszeichnung. Ihre Arbeit zeige, wie Nervenzellen im Gehirn Erinnerungen, Gefühle und Verhaltensweisen formen.",
+    "image": "https://images.tagesschau.de/image/37da1fc0-e9ca-4787-bd9f-125fea2a8fea/AAABoTCE1nc/AAABnSSvrFg/16x9-big/deisseroth-hegemann-nagel-100.jpg?width=1920"
+  },
+  {
     "id": "106cb3e02db6aeb4631c",
     "title": "Das Phantom der Oper in Köln 2026 - Infos, Tickets, Termine",
     "url": "https://www.koeln.de/veranstaltungen/phantom-der-oper-musical/",
@@ -286,6 +718,15 @@
     "date": "2026-03-31T13:18:22+00:00",
     "summary": "\"Das Phantom der Oper\" ist eines der weltweit bekanntesten Musicals. In Köln läuft \"Das Phantom der Oper\" ab dem 5. November 2026 im Musical Dome.",
     "image": "https://www.koeln.de/wp-content/uploads/2026/11/phantom-der-oper-07-Julian-Huke-Photography-2026-2000.jpg"
+  },
+  {
+    "id": "f9910ca29dd95f4f8fd2",
+    "title": "Das sind die verkaufsoffenen Sonntage 2026 in Köln",
+    "url": "https://www.koeln.de/leben/verkaufsoffener-sonntag-koeln/",
+    "source": "koeln.de",
+    "date": "2023-09-25T09:12:00+00:00",
+    "summary": "Verkaufsoffene Sonntage in Köln. Alle aktuellen Termine mit Datum ✓ Öffnungszeiten ✓ Anlass und Programm ✓ Innenstadt ✓ Stadtteile",
+    "image": "https://www.koeln.de/wp-content/uploads/2023/12/hohe-imago0197250582h.jpg"
   },
   {
     "id": "1ece725ab543c080c797",
