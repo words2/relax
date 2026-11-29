@@ -163,7 +163,7 @@ def enrich_article(session, post):
         image = meta("og:image", "twitter:image", "twitter:image:src")
         desc = meta("og:description", "description", "twitter:description")
         title = meta("og:title", "twitter:title")
-        date = parse_dt(meta("article:published_time", "og:article:published_time", "datePublished", "date"))
+        date = parse_dt(meta("article:published_time", "og:article:published_time", "datePublished", "date")) or find_date(soup)
         if image and not post.get("image"):
             post["image"] = urljoin(post["url"], image)
         elif image:
