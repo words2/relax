@@ -6,7 +6,6 @@ body{
 }
 .feed-wrap{width:min(760px,calc(100% - 32px));margin:70px auto 80px}
 .feed{
-  background:rgba(221 221 221);
   border-radius:15px;
   overflow:hidden;
   box-shadow:0 12px 40px rgba(0,0,0,.16);
@@ -18,7 +17,7 @@ body{
 
 .post{
   padding:22px 26px;
-  background:rgba(255,255,255,.92);
+  background:rgba(221 221 221);
   border-radius:14px;
   box-shadow:0 12px 40px rgba(0,0,0,.16);
 }
