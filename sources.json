@@ -1,15 +1,6 @@
 {
   "sources": [
     {
-      "url": "https://dennikn.sk/#"
-    },
-    {
-      "url": "https://dennikn.sk/tema/moralka/"
-    },
-    {
-      "url": "https://www.sme.sk/tech/clovek"
-    },
-    {
       "url": "https://taz.de/Gesellschaft/Alltag/!p4632/"
     },
     {
@@ -17,12 +8,6 @@
     },
     {
       "url": "https://taz.de/Gesellschaft/Reise/!p4638/"
-    },
-    {
-      "url": "https://www.sme.sk/tech/biologia"
-    },
-    {
-      "url": "https://blog.sme.sk/?ref=menu"
     },
     {
       "url": "https://www.ta3.com/cestovanie"
@@ -46,15 +31,6 @@
       "url": "https://taz.de/Oeko/Wissenschaft/!p4636/"
     },
     {
-      "url": "https://www.sme.sk/tech"
-    },
-    {
-      "url": "https://dennikn.sk/veda/"
-    },
-    {
-      "url": "https://dennikn.sk/tema/vedecky-podcast-n2/"
-    },
-    {
       "url": "https://www.aktuality.sk/tema/veda-vyskum-nasa-sanca/"
     },
     {
@@ -65,9 +41,6 @@
     },
     {
       "url": "https://www.tagesschau.de/wissen/forschung"
-    },
-    {
-      "url": "https://www.koeln.de/"
     },
     {
       "url": "https://www.tagesschau.de/kultur"
@@ -89,9 +62,6 @@
     },
     {
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"
-    },
-    {
-      "url": "https://hry.sme.sk/?ref=hlav"
     },
     {
       "url": "https://www.radioeins.de/themen/comedy/"
