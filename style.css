@@ -4,7 +4,7 @@ body{
   background:#ffffff url("assets/background.jpg") center center / cover fixed no-repeat;
   color:#111;
 }
-.feed-wrap{width:min(760px,calc(100% - 32px));margin:70px auto 80px}
+.feed-wrap{width:min(660px,calc(100% - 32px));margin:70px auto 80px}
 .feed{
   display:flex;
   flex-direction:column;
@@ -18,7 +18,7 @@ body{
   box-shadow:0 12px 40px rgba(0,0,0,.16);
 }
 
-.post-image{display:block;width:100%;max-height:360px;object-fit:cover;margin:0 0 16px;border-radius:13px;background:#eee}
+.post-image{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin:0 0 16px;border-radius:3px;background:#eee}
 .post:last-child{border-bottom:0}
 .title{display:block;color:#111;text-decoration:none;font-size:21px;line-height:1.28;font-weight:650}
 .title:hover{text-decoration:underline}
