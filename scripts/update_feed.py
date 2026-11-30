@@ -16,7 +16,7 @@ known = {p.get("id") for p in posts}
 first_run = not posts
 NOW = datetime.now(timezone.utc).isoformat(timespec="seconds")
 
-UA = "Mozilla/5.0 (compatible; GitHubFeed/1.0; +https://github.com/)"
+UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 
 NAMES = {
     "bbc.com": "BBC", "bbc.co.uk": "BBC", "sme.sk": "SME", "blog.sme.sk": "SME Blog",
@@ -179,7 +179,7 @@ def enrich_article(session, post):
     return post
 
 session = requests.Session()
-session.headers.update({"User-Agent": UA, "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"})
+session.headers.update({"User-Agent": UA, "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8", "Accept-Language": "sk,en;q=0.8,de;q=0.6"})
 
 limit = S.get("initial_posts_per_source", 3) if first_run else 8
 added = []
