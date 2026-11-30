@@ -210,6 +210,7 @@ for item in CFG["sources"]:
                 continue
             if from_feed:
                 p["from_feed_title"] = True
+            p["from"] = page_url    
             p = enrich_article(session, p)
             p.pop("from_feed_title", None)
             if not p.get("date"):
