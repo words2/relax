@@ -1,14 +1,5 @@
 {
   "sources": [
-    { 
-      "url": "https://www.theguardian.com/international/rss" 
-    },
-    { 
-      "url": "https://www.theguardian.com/science/rss" 
-    },
-    { 
-      "url": "https://www.theguardian.com/culture/rss" 
-    },
     {
       "url": "https://www.tagesschau.de/archiv/allemeldungen"
     },
