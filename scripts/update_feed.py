@@ -204,7 +204,7 @@ for item in CFG["sources"]:
                     pass
         if not found:
             found = html_fallback(page_url, r.content, limit=8)
-
+            print(f"{page_url}: {len(found)} found, rss={from_feed}")
         for p in found[:limit]:
             if p["id"] in known:
                 continue
