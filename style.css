@@ -1,7 +1,7 @@
 html,body{margin:0;min-height:100%;font-family:avenir;}
 body{
   min-height:100vh;
-  background:#000000 url("assets/background.jpg") center center / cover fixed no-repeat;
+  background:#ffffff url("assets/background.jpg") center center / cover fixed no-repeat;
   color:#111;
 }
 .feed-wrap{width:min(760px,calc(100% - 32px));margin:70px auto 80px}
