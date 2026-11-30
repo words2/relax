@@ -1,5 +1,25 @@
 [
   {
+    "id": "dcf4491689c0a910ee0c",
+    "title": "Polens Präsident Nawrocki stoppt Lockerung des Abtreibungsrechts",
+    "url": "https://www.tagesschau.de/ausland/europa/polen-abtreibungsrecht-lockerung-veto-100.html",
+    "source": "tagesschau",
+    "date": "2026-11-30T21:15:22+00:00",
+    "summary": "Die Abtreibungsgesetze in Polen zählen zu den strengsten in Europa. Die Tusk-Regierung hatte zuletzt eine Lockerung durch das Parlament gebracht. Doch Präsident Nawrocki legte sein Veto gegen die Liberalisierung ein.",
+    "image": "https://images.tagesschau.de/image/b0691a50-7dcd-4774-8248-3e071ed8893e/AAABoi2hl08/AAABnSSvrFg/16x9-big/nawrocki-142.jpg?width=1280",
+    "from": "https://www.tagesschau.de/archiv/allemeldungen"
+  },
+  {
+    "id": "d8f81b3f974312a6b45a",
+    "title": "Niederlage für Sánchez: Spanien hat den \"Überlebenskünstler\" abgewählt",
+    "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-152.html",
+    "source": "tagesschau",
+    "date": "2026-11-30T20:22:09+00:00",
+    "summary": "Die Sozialdemokraten haben die Wahl in Spanien verloren, Parteichef Sánchez ist zurückgetreten. Mit ihm geht der letzte sozialdemokratische Regierungschef eines größeren EU-Landes. Fünf Erkenntnisse zum Wahlausgang. Von S. Kisters.",
+    "image": "https://images.tagesschau.de/image/e4301669-0b70-4115-b1bd-aab53ce65d96/AAABoi0GSBM/AAABnSSvrFg/16x9-big/sanchez-274.jpg?width=1280",
+    "from": "https://www.tagesschau.de/archiv/allemeldungen"
+  },
+  {
     "id": "e4bc6d25a24063ba3a49",
     "title": "Hazel Brugger - Good Evening Europe | koeln.de",
     "url": "https://www.koeln.de/event/hazel-brugger-good-evening-europe/",
@@ -181,6 +201,16 @@
     "image": "https://taz.de/picture/8895517/948/42675163.jpeg"
   },
   {
+    "id": "604c4d796f78eada2acc",
+    "title": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
+    "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
+    "source": "tagesschau",
+    "date": "2026-11-30T18:48:59+00:00",
+    "summary": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna Giordano.",
+    "image": "https://images.tagesschau.de/image/891f9ad2-0b41-44a9-a1a8-8bc17c5f30e5/AAABoi2TBd8/AAABnSSvrFg/16x9-big/merz-meloni-124.jpg?width=1280",
+    "from": "https://www.tagesschau.de/archiv/allemeldungen"
+  },
+  {
     "id": "eb1194de3f95fd615c1b",
     "title": "Mehrheitsführer im US-Senat: Richtungsentscheidung für die Demokraten",
     "url": "https://taz.de/Mehrheitsfuehrer-im-US-Senat/!6234451/",
@@ -235,6 +265,16 @@
     "image": "https://img.aktuality.sk/foto/maros-sefcovic/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/8uRktkpTURBXy9jYWI4YTc0YmFlMmIyYWQxOTNiNDc2MDA2ODBlZmZkNi5qcGeSlQMAzKzNFXzNDBWVAs0H0ADCww?st=fUhCHzcM0s0bbck4EX9LtgqiGQUY9HD5Z9qGPRrD34I&ts=1795993200&e=0"
   },
   {
+    "id": "29ecac67c7f30112df1c",
+    "title": "Fünfter Kriegswinter in der Ukraine: \"Wir sind nicht vorbereitet genug\"",
+    "url": "https://www.tagesschau.de/ausland/europa/ukraine-winter-vorbereitungen-100.html",
+    "source": "tagesschau",
+    "date": "2026-11-30T18:37:32+00:00",
+    "summary": "Mehr als 50 Mal wurden die beiden wichtigsten verbliebenen Kraftwerke in Kiew dieses Jahr von Russland angegriffen. Nun geht die Ukraine in den fünften Kriegswinter. Welche Maßnahmen haben die Behörden ergriffen? Von Tobias Dammers.",
+    "image": "https://images.tagesschau.de/image/1d1f22dd-02c5-4870-89ee-1e76283bf7f5/AAABoi2Iic0/AAABnSSvrFg/16x9-big/zerstoerung-kraftwerk-ukraine-102.jpg?width=1280",
+    "from": "https://www.tagesschau.de/archiv/allemeldungen"
+  },
+  {
     "id": "eeb5d6b16d07a65789d6",
     "title": "Die Lage in Afghanistan: Verhängnisvolle Gerüchte um Frauenrechte",
     "url": "https://taz.de/Die-Lage-in-Afghanistan/!6234481/",
@@ -242,6 +282,16 @@
     "date": "2026-11-30T18:35:00+00:00",
     "summary": "Angeblich dürfen afghanische Frauen nicht mehr ihren eigenen Namen verwenden – ein Hype in den sozialen Medien, der vor allem Rechten nützt. mehr...",
     "image": "https://taz.de/picture/8895371/948/42676346.jpeg"
+  },
+  {
+    "id": "b7c56a18a598460794fd",
+    "title": "Warum der Bund für Corona-Impfschäden haftet",
+    "url": "https://www.tagesschau.de/inland/gesellschaft/bgh-impfschaeden-haftung-100.html",
+    "source": "tagesschau",
+    "date": "2026-11-30T18:23:05+00:00",
+    "summary": "Vor rund einem Jahr entschied der Bundesgerichtshof: Wenn Ärzte während der Pandemie Fehler bei der Corona-Impfung gemacht haben, haftet der Staat. Doch wer genau? Der Bund oder die Länder? Darüber hat der BGH heute entschieden. Von Anne Stein.",
+    "image": "https://images.tagesschau.de/image/6a18af83-e48c-4699-839d-75655d1eff15/AAABnkpc0Zw/AAABnSSvrFg/16x9-big/bgh-schild-100.jpg?width=1280",
+    "from": "https://www.tagesschau.de/archiv/allemeldungen"
   },
   {
     "id": "d1a67c344c05b046ce6d",
@@ -1954,6 +2004,16 @@
     "image": "https://images.tagesschau.de/image/37da1fc0-e9ca-4787-bd9f-125fea2a8fea/AAABoTCE1nc/AAABnSSvrFg/16x9-big/deisseroth-hegemann-nagel-100.jpg?width=1920"
   },
   {
+    "id": "97bb7768710c0a18ae62",
+    "title": "Nachrichten und Hintergründe",
+    "url": "https://www.tagesschau.de/wahlarchiv/laenderparlamente/mecklenburg-vorpommern",
+    "source": "tagesschau",
+    "date": "2026-09-20T16:03:40+00:00",
+    "summary": "Überblick zu Hintergründen, Analysen und Interviews bei tagesschau.de - die erste Adresse für Nachrichten und umfassende Berichte zu aktuellen Themen.",
+    "image": "https://images.tagesschau.de/image/89045d82-5cd5-46ad-8f91-73911add30ee/AAABlpITK5s/AAABnSSvrFg/16x9-big/tagesschau-logo-100.jpg?width=1280",
+    "from": "https://www.tagesschau.de/archiv/allemeldungen"
+  },
+  {
     "id": "106cb3e02db6aeb4631c",
     "title": "Das Phantom der Oper in Köln 2026 - Infos, Tickets, Termine",
     "url": "https://www.koeln.de/veranstaltungen/phantom-der-oper-musical/",
@@ -1961,6 +2021,16 @@
     "date": "2026-03-31T13:18:22+00:00",
     "summary": "\"Das Phantom der Oper\" ist eines der weltweit bekanntesten Musicals. In Köln läuft \"Das Phantom der Oper\" ab dem 5. November 2026 im Musical Dome.",
     "image": "https://www.koeln.de/wp-content/uploads/2026/11/phantom-der-oper-07-Julian-Huke-Photography-2026-2000.jpg"
+  },
+  {
+    "id": "411563fdaa879799670e",
+    "title": "Nachrichten und Hintergründe",
+    "url": "https://www.tagesschau.de/wahlarchiv/europaeisches_parlament",
+    "source": "tagesschau",
+    "date": "2024-08-26T11:19:24+00:00",
+    "summary": "Überblick zu Hintergründen, Analysen und Interviews bei tagesschau.de - die erste Adresse für Nachrichten und umfassende Berichte zu aktuellen Themen.",
+    "image": "https://images.tagesschau.de/image/89045d82-5cd5-46ad-8f91-73911add30ee/AAABlpITK5s/AAABnSSvrFg/16x9-big/tagesschau-logo-100.jpg?width=1280",
+    "from": "https://www.tagesschau.de/archiv/allemeldungen"
   },
   {
     "id": "f9910ca29dd95f4f8fd2",
@@ -1979,5 +2049,15 @@
     "date": "2023-09-01T06:50:56+00:00",
     "summary": "Weihnachtsmarkt am Dom oder in der Altstadt: Übersicht der Weihnachtsmärkte in Köln und Umgebung 2026 mit Öffnungszeiten, Stadtplan, Verkehr und Übernachtung.",
     "image": "https://www.koeln.de/wp-content/uploads/2023/08/weihnachtsmarkt-am-koelner-dom-imago-futureimage-95332928-1.jpg"
+  },
+  {
+    "id": "3c53a58f2f33e9fc3971",
+    "title": "Regionalnachrichten aus Mecklenburg-Vorpommern",
+    "url": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern",
+    "source": "tagesschau",
+    "date": "2023-04-20T12:43:18+00:00",
+    "summary": "Nachrichten des Tages aus Mecklenburg-Vorpommern. Die wichtigsten Regionalnachrichten aus den Bundesländern auf tagesschau.de",
+    "image": "https://images.tagesschau.de/image/89045d82-5cd5-46ad-8f91-73911add30ee/AAABlpITK5s/AAABnSSvrFg/16x9-big/tagesschau-logo-100.jpg?width=1280",
+    "from": "https://www.tagesschau.de/archiv/allemeldungen"
   }
 ]
