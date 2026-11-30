@@ -72,6 +72,15 @@
     "image": "https://www.ta3.com/cdn/2026/04/14/1338487/16x9-big/zelenskyj-merz-jpg.jpg?v=36574"
   },
   {
+    "id": "c9140ea065c2ad0ab40a",
+    "title": "DWP cyber attack likely carried out using AI, says Burnham",
+    "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+    "source": "feeds.bbci.co.uk",
+    "date": "2026-11-30T16:09:37+00:00",
+    "summary": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a47/live/eb2a8410-ecd4-11f1-9bde-a990e3a760d4.jpg"
+  },
+  {
     "id": "d9e32d115a1a4928496a",
     "title": "Na plátna kín sa vracajú Avangeri a pokračovať bude aj Duna",
     "url": "https://www.aktuality.sk/clanok/W72qFe3/na-platna-kin-sa-vracaju-avangeri-a-pokracovat-bude-aj-duna/",
@@ -286,6 +295,15 @@
     "date": "2026-11-30T10:20:00+00:00",
     "summary": "Niekto sa tam ráno zastaví len po kávu, iný si cestou na dovolenku dá obed a ďalší príde umyť auto. Podľa prieskumu Instant Research agentúry Ipsos pre spoločnosť Shell sa takmer 87 % slovenských vodičov zastavuje na čerpacích staniciach aj vtedy, keď nepotrebujú tankovať. Pozreli sme sa na to, čo ich tam láka.",
     "image": "https://img.aktuality.sk/foto/cerpacia-stanica-uz-davno-nie-je-len-miesto-kde-natankujete-a-idete-dalej/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/qmOktkpTURBXy82MGMxMjI4NGIyYTE5ODhjZDNiNTNjYTgyMWY5ZjAyZC5qcGeSlQMAUc0Dds0B8pUCzQfQAMLD?st=uT4eJHdszhFvr6qKJqwmGr7iEsVOkKADvdhjLLWZa6k&ts=1795993200&e=0"
+  },
+  {
+    "id": "9491479373814c2c8e37",
+    "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+    "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+    "source": "feeds.bbci.co.uk",
+    "date": "2026-11-30T10:17:10+00:00",
+    "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0e8/live/1e985050-ecaa-11f1-99b6-a35a62fa4264.jpg"
   },
   {
     "id": "567a949c3404543f7cfe",
@@ -1152,6 +1170,33 @@
     "image": "https://doma.aktuality.sk/wp-content/uploads/2026/10/skupina-priatelov-obeduje.jpg"
   },
   {
+    "id": "6811ba22810e73a48586",
+    "title": "Pensions and benefits services still down after 'cyber incident'",
+    "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+    "source": "feeds.bbci.co.uk",
+    "date": "2026-11-28T16:01:09+00:00",
+    "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8250/live/ce59c850-eb44-11f1-867f-2ba50c8646d5.jpg"
+  },
+  {
+    "id": "3953d8b93f75f4995324",
+    "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+    "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+    "source": "feeds.bbci.co.uk",
+    "date": "2026-11-28T11:35:34+00:00",
+    "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg"
+  },
+  {
+    "id": "bb0be17c4eefba012431",
+    "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
+    "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
+    "source": "feeds.bbci.co.uk",
+    "date": "2026-11-28T01:30:50+00:00",
+    "summary": "With an official PC version potentially still months away, fans are getting impatient.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4da6/live/634898f0-ea88-11f1-99b6-a35a62fa4264.jpg"
+  },
+  {
     "id": "eaeda1339277de895e61",
     "title": "Zaberá vám pranie oblečenia priveľa času? Osvojte si pár jednoduchých zvykov a zmeňte to",
     "url": "https://doma.aktuality.sk/interier/osvojte-si-tieto-zvyky-odnaucia-vas-prat-castejsie-nez-naozaj-musite/",
@@ -1188,6 +1233,15 @@
     "image": "https://doma.aktuality.sk/wp-content/uploads/2026/11/vianocna-sutaz-1.jpg"
   },
   {
+    "id": "3c01055c44d74eefc54e",
+    "title": "Why is there a shortage of 'wizard' elevator mechanics?",
+    "url": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
+    "source": "feeds.bbci.co.uk",
+    "date": "2026-11-27T00:02:19+00:00",
+    "summary": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c0e/live/0c8a5940-e7e0-11f1-99a1-253766e7ad8b.jpg"
+  },
+  {
     "id": "bc3e786da21e1cdf9707",
     "title": "Kúrite celý deň alebo vypínate radiátory? Čo sa javí ako efektívnejšie a úspornejšie vás asi prekvapí",
     "url": "https://doma.aktuality.sk/technika/kurite-cely-den-alebo-radiatory-vypinate-co-sa-javi-ako-efektivnejsie-a-uspornejsie/",
@@ -1197,6 +1251,15 @@
     "image": "https://doma.aktuality.sk/wp-content/uploads/2026/11/peniaze-a-kurenie.jpg"
   },
   {
+    "id": "1319dbd59774efca6935",
+    "title": "Asia made a big AI bet on Nvidia. What happens now?",
+    "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
+    "source": "feeds.bbci.co.uk",
+    "date": "2026-11-26T23:08:12+00:00",
+    "summary": "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c76/live/9f54a560-e956-11f1-a629-63e812fa871f.jpg"
+  },
+  {
     "id": "971379801683b9da5e1e",
     "title": "Deutsche Firmen forschen an Technik für Waffendepots im Weltraum",
     "url": "https://www.tagesschau.de/wissen/waffendepots-orbit-100.html",
@@ -1204,6 +1267,15 @@
     "date": "2026-11-26T19:15:35+00:00",
     "summary": "Angesichts der globalen Bedrohungslage gewinnt der Weltraum beim Thema Verteidigung an Bedeutung. Eine neue Technologie aus Deutschland soll den schnellen Transport von Waffen aus dem Orbit auf die Erde ermöglichen. Von U. Gradwohl und L.Wager.",
     "image": "https://images.tagesschau.de/image/1b467c13-52f4-4d93-8299-ea82deefda42/AAABohgyC2k/AAABnSSvrFg/16x9-big/konzeptzeichnungen-atmos-100.jpg?width=1920"
+  },
+  {
+    "id": "29f2b2d83a49bfb7f98c",
+    "title": "Musk's plan to send a million SpaceX data satellites into space approved",
+    "url": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
+    "source": "feeds.bbci.co.uk",
+    "date": "2026-11-26T09:27:44+00:00",
+    "summary": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5383/live/4c315c90-e968-11f1-a094-5fdc692f3e33.jpg"
   },
   {
     "id": "8c98eb3967a0abde5750",
