@@ -1,10 +1,7 @@
 {
   "sources": [
     {
-      "url": "https://www.theguardian.com/uk/lifeandstyle/rss"
-    },
-    {
-      "url": "https://www.theguardian.com/uk/culture/rss"
+      "url": "https://www.theguardian.com/europe"
     },
     {
       "url": "https://www.tagesschau.de/archiv/allemeldungen"
