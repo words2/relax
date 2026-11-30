@@ -16,6 +16,9 @@
   <p id="empty" class="empty" hidden>Feed zatiaľ neobsahuje žiadne články.</p>
 </main>
   <script>
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+window.scrollTo(0, 0);
+window.addEventListener("pageshow", e => { if (e.persisted) window.scrollTo(0, 0); });
     function formatDate(iso) {
       const d = new Date(iso);
       if (!iso || isNaN(d)) return "";
