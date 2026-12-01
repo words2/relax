@@ -45,14 +45,14 @@ body{
   gap:20px;
 }
 .post{
-  padding:23px 27px;
+  padding:23px 29px;
   background:rgba(221 221 221);
   border-radius:14px;
   box-shadow:0 12px 40px rgba(0,0,0,.16);
 }
 
 .post-image{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin:0 0 16px;border-radius:13px;background:#eee}
-.title{display:block;color:#111;text-decoration:none;font-size:19px;line-height:1.28;font-weight:650}
+.title{display:block;color:#111;text-decoration:none;font-size:18px;line-height:1.28;font-weight:650}
 .title:hover{text-decoration:underline}
 .meta{margin-top:9px;color:#666;font-size:13px}
 .summary{margin:10px 0 0;color:#333;font-size:15px;line-height:1.45}
