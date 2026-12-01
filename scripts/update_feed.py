@@ -147,7 +147,7 @@ def find_date(soup):
     return parse_dt(t["datetime"]) if t else ""
 def enrich_article(session, post):
     try:
-        r = session.get(post["url"], timeout=12)
+        r = session.get(post["url"], timeout=8)
         if not r.ok:
             return post
         soup = BeautifulSoup(r.content, "html.parser")
@@ -177,16 +177,22 @@ def enrich_article(session, post):
     except Exception:
         pass
     return post
+    
+import time
+from concurrent.futures import ThreadPoolExecutor
 
 session = requests.Session()
 session.headers.update({"User-Agent": UA, "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8", "Accept-Language": "sk,en;q=0.8,de;q=0.6"})
 
+START = time.time()
+BUDGET = 200  # sekundy; potom sa už stránky článkov neotvárajú
+TIMEOUT = min(S.get("request_timeout_seconds", 10), 10)
 limit = S.get("initial_posts_per_source", 3) if first_run else S.get("posts_per_source", 30)
-added = []
-for item in CFG["sources"]:
+
+def fetch_source(item):
     page_url = item["url"]
     try:
-        r = session.get(page_url, timeout=S["request_timeout_seconds"])
+        r = session.get(page_url, timeout=TIMEOUT)
         r.raise_for_status()
         found, from_feed = [], False
         if "xml" in (r.headers.get("content-type") or "").lower() or r.text.lstrip().startswith(("<?xml", "<rss", "<feed")):
@@ -194,7 +200,7 @@ for item in CFG["sources"]:
         else:
             for feed_url in discover_feed_urls(page_url, r.content):
                 try:
-                    fr = session.get(feed_url, timeout=12)
+                    fr = session.get(feed_url, timeout=TIMEOUT)
                     if fr.ok:
                         cand = parse_feed(fr.content, page_url)
                         if cand:
@@ -205,23 +211,40 @@ for item in CFG["sources"]:
         if not found:
             found = html_fallback(page_url, r.content, limit=limit)
         print(f"{page_url}: {len(found)} found, rss={from_feed}")
-        for p in found[:limit]:
-            if p["id"] in known:
-                continue
-            if from_feed:
-                p["from_feed_title"] = True
-            p["from"] = page_url    
-            p = enrich_article(session, p)
-            p.pop("from_feed_title", None)
-            if not p.get("date"):
-                p["date"] = NOW  # source gives no date: use the time we first saw it
-            known.add(p["id"])
-            added.append(p)
+        for p in found:
+            p["from"] = page_url
+            p["from_feed_title"] = from_feed
+        return found[:limit]
     except Exception as e:
         print("SOURCE ERROR:", page_url, repr(e))
+        return []
+
+with ThreadPoolExecutor(max_workers=8) as ex:
+    results = list(ex.map(fetch_source, CFG["sources"]))
+
+added = []
+for found in results:
+    for p in found:
+        if p["id"] in known:
+            continue
+        known.add(p["id"])
+        added.append(p)
+
+def finish(p):
+    # stránku článku otvárame len keď feed nedal všetko a nevyčerpal sa časový limit
+    complete = p.get("from_feed_title") and p.get("image") and p.get("summary") and p.get("date")
+    if not complete and time.time() - START < BUDGET:
+        enrich_article(session, p)
+    p.pop("from_feed_title", None)
+    if not p.get("date"):
+        p["date"] = NOW
+    return p
+
+with ThreadPoolExecutor(max_workers=12) as ex:
+    added = list(ex.map(finish, added))
 
 posts = added + posts
 posts.sort(key=lambda p: p.get("date") or "", reverse=True)
 posts = posts[:S["max_posts"]]
-POSTS_FILE.write_text(json.dumps(posts, ensure_ascii=False, indent=2), encoding="utf-8")
-print("Added:", len(added), "Total:", len(posts))
+POSTS_FILE.write_text(json.dumps(posts, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+print("Added:", len(added), "Total:", len(posts), "Seconds:", int(time.time() - START))
