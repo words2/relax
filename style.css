@@ -72,7 +72,7 @@ body{
 }
 
 @media(max-width:600px){
-    .feed-wrap{width:calc(100% - 18px);margin:56px auto 40px}
+  .feed-wrap{width:calc(100% - 18px);margin:18px auto 40px}
   .post{padding:18px}
   .title{font-size:19px}
 }
