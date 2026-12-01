@@ -246,5 +246,7 @@ with ThreadPoolExecutor(max_workers=12) as ex:
 posts = added + posts
 posts.sort(key=lambda p: p.get("date") or "", reverse=True)
 posts = posts[:S["max_posts"]]
-POSTS_FILE.write_text(json.dumps(posts, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+POSTS_FILE.write_text(
+    "[\n" + ",\n".join(json.dumps(p, ensure_ascii=False, separators=(",", ":")) for p in posts) + "\n]\n",
+    encoding="utf-8")
 print("Added:", len(added), "Total:", len(posts), "Seconds:", int(time.time() - START))
