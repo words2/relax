@@ -13,9 +13,9 @@ body{
 }
 .site-title{
   margin:0;
-  color:#fff;
+  color:#ddd;
   font-family:"Nunito Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
-  font-size:34px;
+  font-size:23px;
   font-weight:700;
   line-height:1.1;
   text-shadow:0 2px 12px rgba(0,0,0,.35);
@@ -26,8 +26,8 @@ body{
   box-sizing:border-box;
   padding:10px 14px;
   border:0;
-  border-radius:4px;
-  background:rgba(255,255,255,.92);
+  border-radius:14px;
+  background:#ddd;
   color:#111;
   font-family:inherit;
   font-size:16px;
