@@ -4,7 +4,7 @@ body{
   background:#60a2c4 url("assets/background.jpg") center center / cover fixed no-repeat;
   color:#111;
 }
-.feed-wrap{width:min(600px,calc(100% - 32px));margin:30px auto 80px}
+.feed-wrap{width:min(600px,calc(100% - 32px));margin:25px auto 80px}
 
 .site-header{
   display:flex;
