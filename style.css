@@ -4,15 +4,36 @@ body{
   background:#60a2c4 url("assets/background.jpg") center center / cover fixed no-repeat;
   color:#111;
 }
+.site-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  margin:0 0 20px;
+}
 .site-title{
-  margin:-10 0 20px;
-  color:#ddd;
+  margin:0;
+  color:#fff;
   font-family:"Nunito Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
-  font-size:23px;
+  font-size:34px;
   font-weight:700;
   line-height:1.1;
   text-shadow:0 2px 12px rgba(0,0,0,.35);
 }
+.search{
+  flex:1;
+  max-width:260px;
+  box-sizing:border-box;
+  padding:10px 14px;
+  border:0;
+  border-radius:4px;
+  background:rgba(255,255,255,.92);
+  color:#111;
+  font-family:inherit;
+  font-size:16px;
+  outline:none;
+}
+.search:focus{box-shadow:0 0 0 2px rgba(255,255,255,.9)}
 .feed-wrap{width:min(660px,calc(100% - 32px));margin:70px auto 80px}
 .feed{
   display:flex;
