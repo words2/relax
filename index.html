@@ -16,6 +16,7 @@
       <input id="search" class="search" type="search" placeholder="search" aria-label="Hľadať v článkoch" autocomplete="off">
     </header>
     <section id="feed" class="feed" aria-live="polite"></section>
+    <button id="more" class="more" hidden>Zobraziť ďalšie</button>
     <p id="empty" class="empty" hidden></p>
   </main>
   <script>
@@ -24,6 +25,8 @@
     window.addEventListener("pageshow", e => { if (e.persisted) window.scrollTo(0, 0); });
 
     let allPosts = [];
+    const PAGE = 40;
+    let shown = PAGE;
 
     function formatDate(iso) {
       const d = new Date(iso);
@@ -35,7 +38,7 @@
       return `${p.day}. ${p.month}. ${p.year} · ${p.hour}:${p.minute}`;
     }
 
-    // malé písmená a bez diakritiky, aby "cestovanie" našlo aj "Čestovanie"
+    // malé písmená a bez diakritiky, aby "cestovanie" našlo aj "čestovanie"
     function norm(s) {
       return (s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
     }
@@ -51,12 +54,13 @@
       const empty = document.getElementById("empty");
       const words = norm(document.getElementById("search").value).split(/\s+/).filter(Boolean);
       const posts = allPosts.filter(p => matches(p, words));
+      document.getElementById("more").hidden = posts.length <= shown;
       feed.innerHTML = "";
       empty.hidden = posts.length > 0;
       if (!posts.length) {
         empty.textContent = allPosts.length ? "Nič sa nenašlo." : "Feed zatiaľ neobsahuje žiadne články.";
       }
-      for (const post of posts) {
+      for (const post of posts.slice(0, shown)) {
         const article = document.createElement("article");
         article.className = "post";
         if (post.image) {
@@ -109,7 +113,8 @@
       });
     }
 
-    document.getElementById("search").addEventListener("input", render);
+    document.getElementById("search").addEventListener("input", () => { shown = PAGE; render(); });
+    document.getElementById("more").addEventListener("click", () => { shown += PAGE; render(); });
     run();
     setInterval(run, 5 * 60 * 1000);
   </script>
