@@ -58,7 +58,7 @@
       feed.innerHTML = "";
       empty.hidden = posts.length > 0;
       if (!posts.length) {
-        empty.textContent = allPosts.length ? "Nič sa nenašlo." : "Feed zatiaľ neobsahuje žiadne články.";
+        empty.textContent = allPosts.length ? "Nothing found." : "Feed zatiaľ neobsahuje žiadne články.";
       }
       for (const post of posts.slice(0, shown)) {
         const article = document.createElement("article");
