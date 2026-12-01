@@ -1,78 +1,279 @@
 {
   "sources": [
-    {
-      "url": "https://www.tagesschau.de/archiv/allemeldungen"
-    },
-    {
-      "url": "https://taz.de/Gesellschaft/Alltag/!p4632/"
-    },
-    {
-      "url": "https://www.koeln.de/veranstaltungen/top-events/"
-    },
-    {
-      "url": "https://www.bbc.com/future-planet"
-    },
-    {
-      "url": "https://taz.de/Gesellschaft/Reise/!p4638/"
-    },
-    {
-      "url": "https://www.ta3.com/cestovanie"
-    },
-    {
-      "url": "https://www.bbc.com/travel"
-    },
-    {
-      "url": "https://www.bbc.com/travel/cultural-experiences"
-    },
-    {
-      "url": "https://www.bbc.com/travel/adventures"
-    },
-    {
-      "url": "https://www.aktuality.sk/cestovanie/"
-    },
-    {
-      "url": "https://doma.aktuality.sk/"
-    },
-    {
-      "url": "https://taz.de/Oeko/Wissenschaft/!p4636/"
-    },
-    {
-      "url": "https://www.aktuality.sk/tema/veda-vyskum-nasa-sanca/"
-    },
-    {
-      "url": "https://www.ta3.com/veda"
-    },
-    {
-      "url": "https://www.tagesschau.de/wissen"
-    },
-    {
-      "url": "https://www.tagesschau.de/wissen/forschung"
-    },
-    {
-      "url": "https://www.tagesschau.de/kultur"
-    },
-    {
-      "url": "https://www.bbc.com/culture/music"
-    },
-    {
-      "url": "https://taz.de/Kultur/Kuenste/!p4642/"
-    },
-    {
-      "url": "https://www.bbc.com/culture"
-    },
-    {
-      "url": "https://taz.de/Kultur/Netzkultur/!p4631/"
-    },
-    {
-      "url": "https://www.bbc.com/culture/film-tv"
-    },
-    {
-      "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"
-    },
-    {
-      "url": "https://www.radioeins.de/themen/comedy/"
-    }
-  ],
+  {
+    "url": "https://www.3sat.de/rss"
+  },
+  {
+    "url": "https://aeon.co/feed.rss"
+  },
+  {
+    "url": "https://www.aktuality.sk/cestovanie/"
+  },
+  {
+    "url": "https://www.aktuality.sk/tema/veda-vyskum-nasa-sanca/"
+  },
+  {
+    "url": "https://www.astronomy.com/feed/"
+  },
+  {
+    "url": "https://www.atlasobscura.com/feeds/latest"
+  },
+  {
+    "url": "https://www.bbc.com/culture"
+  },
+  {
+    "url": "https://www.bbc.com/culture/film-tv"
+  },
+  {
+    "url": "https://www.bbc.com/culture/music"
+  },
+  {
+    "url": "https://www.bbc.com/future-planet"
+  },
+  {
+    "url": "https://www.bbc.com/travel"
+  },
+  {
+    "url": "https://www.bbc.com/travel/adventures"
+  },
+  {
+    "url": "https://www.bbc.com/travel/cultural-experiences"
+  },
+  {
+    "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"
+  },
+  {
+    "url": "https://www.cosmosmagazine.com/feed/"
+  },
+  {
+    "url": "https://www.deutschlandfunk.de/kulturportal-100.rss"
+  },
+  {
+    "url": "https://www.deutschlandfunk.de/wissen-106.rss"
+  },
+  {
+    "url": "https://www.deutschlandfunkkultur.de/buecher-108.rss"
+  },
+  {
+    "url": "https://www.deutschlandfunkkultur.de/musikportal-100.rss"
+  },
+  {
+    "url": "https://www.deutschlandfunkkultur.de/psychologie-100.rss"
+  },
+  {
+    "url": "https://www.deutschlandfunkkultur.de/wissenschaft-108.rss"
+  },
+  {
+    "url": "https://www.dw.com/de/rss"
+  },
+  {
+    "url": "https://doma.aktuality.sk/"
+  },
+  {
+    "url": "https://www.faz.net/rss/aktuell/feuilleton"
+  },
+  {
+    "url": "https://www.fontech.sk/feed/"
+  },
+  {
+    "url": "https://www.geo.de/rss"
+  },
+  {
+    "url": "https://www.heise.de/rss/heise-atom.xml"
+  },
+  {
+    "url": "https://hudba.sk/feed/"
+  },
+  {
+    "url": "https://www.interez.sk/feed/"
+  },
+  {
+    "url": "https://www.kino.de/rss"
+  },
+  {
+    "url": "https://www.koeln.de/veranstaltungen/top-events/"
+  },
+  {
+    "url": "https://lithub.com/feed/"
+  },
+  {
+    "url": "https://www.livescience.com/feeds/all"
+  },
+  {
+    "url": "https://www.moviepilot.de/news/rss"
+  },
+  {
+    "url": "https://www.musikexpress.de/feed/"
+  },
+  {
+    "url": "https://nautil.us/feed/"
+  },
+  {
+    "url": "https://www.nationalgeographic.com/pages/topic/latest-stories/rss"
+  },
+  {
+    "url": "https://www.nationalgeographic.de/rss"
+  },
+  {
+    "url": "https://www.nature.com/nature.rss"
+  },
+  {
+    "url": "https://www.newscientist.com/feed/"
+  },
+  {
+    "url": "https://www.npr.org/rss/rss.php?id=1039"
+  },
+  {
+    "url": "https://www.nzz.ch/feuilleton.rss"
+  },
+  {
+    "url": "https://www.openculture.com/feed"
+  },
+  {
+    "url": "https://phys.org/rss-feed/"
+  },
+  {
+    "url": "https://www.popsci.com/feed/"
+  },
+  {
+    "url": "https://www.quantamagazine.org/feed/"
+  },
+  {
+    "url": "https://www.radioeins.de/themen/comedy/"
+  },
+  {
+    "url": "https://refresher.sk/rss"
+  },
+  {
+    "url": "https://www.sciencedaily.com/rss/all.xml"
+  },
+  {
+    "url": "https://www.sciencedaily.com/rss/strange_offbeat.xml"
+  },
+  {
+    "url": "https://www.sciencedaily.com/rss/top/science.xml"
+  },
+  {
+    "url": "https://www.sciencenews.org/feed"
+  },
+  {
+    "url": "https://www.science.org/rss/news_current.xml"
+  },
+  {
+    "url": "https://www.scinexx.de/feed/"
+  },
+  {
+    "url": "https://www.sita.sk/feed/"
+  },
+  {
+    "url": "https://sita.sk/kategoria/kultura/feed/"
+  },
+  {
+    "url": "https://sita.sk/kategoria/veda-a-technika/feed/"
+  },
+  {
+    "url": "https://sita.sk/kategoria/zaujimavosti/feed/"
+  },
+  {
+    "url": "https://www.smithsonianmag.com/rss/"
+  },
+  {
+    "url": "https://www.spektrum.de/alias/rss/spektrum-de/1511484"
+  },
+  {
+    "url": "https://www.spektrum.de/rss/alle"
+  },
+  {
+    "url": "https://www.spiegel.de/kultur/index.rss"
+  },
+  {
+    "url": "https://www.spiegel.de/wissenschaft/index.rss"
+  },
+  {
+    "url": "https://www.startitup.sk/feed/"
+  },
+  {
+    "url": "https://www.sueddeutsche.de/rss/kultur"
+  },
+  {
+    "url": "https://www.ta3.com/cestovanie"
+  },
+  {
+    "url": "https://www.ta3.com/veda"
+  },
+  {
+    "url": "https://www.tagesschau.de/archiv/allemeldungen"
+  },
+  {
+    "url": "https://www.tagesschau.de/kultur"
+  },
+  {
+    "url": "https://www.tagesschau.de/wissen"
+  },
+  {
+    "url": "https://www.tagesschau.de/wissen/forschung"
+  },
+  {
+    "url": "https://taz.de/Gesellschaft/Alltag/!p4632/"
+  },
+  {
+    "url": "https://taz.de/Gesellschaft/Reise/!p4638/"
+  },
+  {
+    "url": "https://taz.de/Kultur/Kuenste/!p4642/"
+  },
+  {
+    "url": "https://taz.de/Kultur/Netzkultur/!p4631/"
+  },
+  {
+    "url": "https://taz.de/Oeko/Wissenschaft/!p4636/"
+  },
+  {
+    "url": "https://www.technologyreview.com/feed/"
+  },
+  {
+    "url": "https://www.teraz.sk/rss/knihy.rss"
+  },
+  {
+    "url": "https://www.teraz.sk/rss/kultura.rss"
+  },
+  {
+    "url": "https://www.teraz.sk/rss/magazin.rss"
+  },
+  {
+    "url": "https://www.teraz.sk/rss/vsetky-spravy.rss"
+  },
+  {
+    "url": "https://www.theguardian.com/culture/rss"
+  },
+  {
+    "url": "https://www.theverge.com/rss/index.xml"
+  },
+  {
+    "url": "https://www.weltderwunder.de/feed/"
+  },
+  {
+    "url": "https://www.wired.com/feed/category/science/latest/rss"
+  },
+  {
+    "url": "https://www.wired.com/feed/rss"
+  },
+  {
+    "url": "https://www.wissenschaft.de/feed/"
+  },
+  {
+    "url": "https://www.zeit.de/rss/index"
+  },
+  {
+    "url": "https://www.zeit.de/rss/kultur"
+  },
+  {
+    "url": "https://www.zeit.de/rss/wissen"
+  },
+  {
+    "url": "https://zive.aktuality.sk/rss/"
+  }
+],
   "settings": {
     "poll_minutes": 15,
     "max_posts": 300,
