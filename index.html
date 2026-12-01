@@ -115,6 +115,15 @@
 
     document.getElementById("search").addEventListener("input", () => { shown = PAGE; render(); });
     document.getElementById("more").addEventListener("click", () => { shown += PAGE; render(); });
+    const header = document.querySelector(".site-header");
+    const searchBox = document.getElementById("search");
+    let lastY = window.scrollY;
+    window.addEventListener("scroll", () => {
+    const y = window.scrollY;
+    if (y < 10 || y < lastY - 6) header.classList.remove("hide");
+    else if (y > lastY + 6 && document.activeElement !== searchBox) header.classList.add("hide");
+    lastY = y;
+}, {passive: true});
     run();
     setInterval(run, 5 * 60 * 1000);
   </script>
