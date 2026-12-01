@@ -11,14 +11,20 @@
 </head>
 <body>
   <main class="feed-wrap">
-  <h1 class="site-title">feed ❍</h1>
-  <section id="feed" class="feed" aria-live="polite"></section>
-  <p id="empty" class="empty" hidden>Feed zatiaľ neobsahuje žiadne články.</p>
-</main>
+    <header class="site-header">
+      <h1 class="site-title">feed ❍</h1>
+      <input id="search" class="search" type="search" placeholder="Hľadať…" aria-label="Hľadať v článkoch" autocomplete="off">
+    </header>
+    <section id="feed" class="feed" aria-live="polite"></section>
+    <p id="empty" class="empty" hidden></p>
+  </main>
   <script>
     if ("scrollRestoration" in history) history.scrollRestoration = "manual";
-window.scrollTo(0, 0);
-window.addEventListener("pageshow", e => { if (e.persisted) window.scrollTo(0, 0); });
+    window.scrollTo(0, 0);
+    window.addEventListener("pageshow", e => { if (e.persisted) window.scrollTo(0, 0); });
+
+    let allPosts = [];
+
     function formatDate(iso) {
       const d = new Date(iso);
       if (!iso || isNaN(d)) return "";
@@ -29,14 +35,27 @@ window.addEventListener("pageshow", e => { if (e.persisted) window.scrollTo(0, 0
       return `${p.day}. ${p.month}. ${p.year} · ${p.hour}:${p.minute}`;
     }
 
-    async function loadFeed() {
-      const response = await fetch("posts.json?x=" + Date.now(), {cache: "no-store"});
-      const posts = await response.json();
-      posts.sort((a, b) => new Date(b.date || 0) - new Date(a.date || 0));
+    // malé písmená a bez diakritiky, aby "cestovanie" našlo aj "Čestovanie"
+    function norm(s) {
+      return (s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    }
+
+    function matches(post, words) {
+      if (!words.length) return true;
+      const hay = norm([post.title, post.summary, post.source, formatDate(post.date)].join(" "));
+      return words.every(w => hay.includes(w));
+    }
+
+    function render() {
       const feed = document.getElementById("feed");
       const empty = document.getElementById("empty");
+      const words = norm(document.getElementById("search").value).split(/\s+/).filter(Boolean);
+      const posts = allPosts.filter(p => matches(p, words));
       feed.innerHTML = "";
       empty.hidden = posts.length > 0;
+      if (!posts.length) {
+        empty.textContent = allPosts.length ? "Nič sa nenašlo." : "Feed zatiaľ neobsahuje žiadne články.";
+      }
       for (const post of posts) {
         const article = document.createElement("article");
         article.className = "post";
@@ -75,6 +94,13 @@ window.addEventListener("pageshow", e => { if (e.persisted) window.scrollTo(0, 0
       }
     }
 
+    async function loadFeed() {
+      const response = await fetch("posts.json?x=" + Date.now(), {cache: "no-store"});
+      allPosts = await response.json();
+      allPosts.sort((a, b) => new Date(b.date || 0) - new Date(a.date || 0));
+      render();
+    }
+
     function run() {
       loadFeed().catch(() => {
         const e = document.getElementById("empty");
@@ -82,6 +108,8 @@ window.addEventListener("pageshow", e => { if (e.persisted) window.scrollTo(0, 0
         e.textContent = "Feed sa nepodarilo načítať.";
       });
     }
+
+    document.getElementById("search").addEventListener("input", render);
     run();
     setInterval(run, 5 * 60 * 1000);
   </script>
