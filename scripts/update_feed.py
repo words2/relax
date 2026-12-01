@@ -181,7 +181,7 @@ def enrich_article(session, post):
 session = requests.Session()
 session.headers.update({"User-Agent": UA, "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8", "Accept-Language": "sk,en;q=0.8,de;q=0.6"})
 
-limit = S.get("initial_posts_per_source", 3) if first_run else 8
+limit = S.get("initial_posts_per_source", 3) if first_run else S.get("posts_per_source", 30)
 added = []
 for item in CFG["sources"]:
     page_url = item["url"]
@@ -203,7 +203,7 @@ for item in CFG["sources"]:
                 except Exception:
                     pass
         if not found:
-            found = html_fallback(page_url, r.content, limit=8)
+            found = html_fallback(page_url, r.content, limit=limit)
         print(f"{page_url}: {len(found)} found, rss={from_feed}")
         for p in found[:limit]:
             if p["id"] in known:
