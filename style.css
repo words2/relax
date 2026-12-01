@@ -22,17 +22,19 @@ body{
 }
 .search{
   flex:1;
-  max-width:260px;
+  max-width:200px;
   box-sizing:border-box;
-  padding:10px 14px;
+  padding:5px 12px;
   border:0;
-  border-radius:14px;
+  border-radius:999px;
   background:#ddd;
-  color:#111;
-  font-family:inherit;
-  font-size:16px;
+  color:#222;
+  font-family:"Nunito Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  font-size:12px;
+  line-height:1.4;
   outline:none;
 }
+.search::placeholder{color:#222;opacity:1}
 .search:focus{box-shadow:0 0 0 2px rgba(255,255,255,.9)}
 .feed-wrap{width:min(660px,calc(100% - 32px));margin:70px auto 80px}
 .feed{
