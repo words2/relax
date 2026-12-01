@@ -56,7 +56,19 @@ body{
 .title:hover{text-decoration:underline}
 .meta{margin-top:9px;color:#666;font-size:13px}
 .summary{margin:10px 0 0;color:#333;font-size:15px;line-height:1.45}
-.empty{background:rgba(255,255,255,.92);padding:24px;border-radius:4px;text-align:center}
+.empty{
+  display:block;
+  width:fit-content;
+  margin:0 auto;
+  padding:5px 14px;
+  border-radius:999px;
+  background:#ddd;
+  color:#555;
+  font-size:12px;
+  line-height:1.4;
+  text-align:center;
+}
+.empty[hidden]{display:none}
 
 .more{
   display:block;
