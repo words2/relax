@@ -234,7 +234,8 @@
 ,
   "settings": {
     "poll_minutes": 15,
-    "max_posts": 300,
+    "max_posts": 1000,
+    "posts_per_source": 30,
     "initial_posts_per_source": 3,
     "request_timeout_seconds": 20
   }
