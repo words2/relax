@@ -169,14 +169,13 @@
   {"url":"https://www.wri.org/insights/rss.xml"},
   {"url":"https://www.xxlmag.com/feed/"},
   {"url":"https://www.zmescience.com/feed/"},
-  {"url":"https://xlr8r.com/feed/"},
-]
-,
-  "settings": {
-    "poll_minutes": 15,
-    "max_posts": 1000,
-    "posts_per_source": 30,
-    "initial_posts_per_source": 3,
-    "request_timeout_seconds": 20
-  }
+  {"url":"https://xlr8r.com/feed/"}
+],
+"settings": {
+  "poll_minutes": 15,
+  "max_posts": 1000,
+  "posts_per_source": 30,
+  "initial_posts_per_source": 3,
+  "request_timeout_seconds": 10
+}
 }
