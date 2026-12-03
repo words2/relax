@@ -56,7 +56,7 @@ body{
 .title{display:block;color:#111;text-decoration:none;font-size:17px;line-height:1.28;font-weight:650}
 .title:hover{text-decoration:underline}
 .meta{margin-top:9px;color:#666;font-size:13px}
-.summary{margin:10px 0 0;color:#333;font-size:15px;line-height:1.45}
+.summary{margin:10px 0 0;color:#333;font-size:16px;line-height:1.45}
 .status{
   display:flex;
   flex-direction:column;
