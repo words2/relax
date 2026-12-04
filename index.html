@@ -13,7 +13,7 @@
   <main class="feed-wrap">
     <header class="site-header">
       <h1 class="site-title">feed_</h1>
-      <input id="search" class="search" type="search" placeholder="search" aria-label="Hľadať v článkoch" autocomplete="off">
+      <input id="search" class="search" type="search" placeholder="search" aria-label="search" autocomplete="off">
     </header>
     <section id="feed" class="feed" aria-live="polite"></section>
     <div class="status">
@@ -61,7 +61,7 @@
       feed.innerHTML = "";
       empty.hidden = posts.length > 0;
       if (!posts.length) {
-        empty.textContent = allPosts.length ? "nothing found" : "Feed zatiaľ neobsahuje žiadne články.";
+        empty.textContent = allPosts.length ? "nothing found" : "There are no posts in the feed yet.";
       }
       for (const post of posts.slice(0, shown)) {
         const article = document.createElement("article");
@@ -135,7 +135,7 @@ article.append(foot);
       loadFeed().catch(() => {
         const e = document.getElementById("empty");
         e.hidden = false;
-        e.textContent = "Feed sa nepodarilo načítať.";
+        e.textContent = "Feed could not be loaded.";
       });
     }
 
