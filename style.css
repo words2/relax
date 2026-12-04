@@ -81,7 +81,7 @@ body{
 }
 .more{cursor:pointer}
 .more[hidden], .empty[hidden]{display:none}
-.post-foot{display:flex;justify-content:flex-end;margin-top:1px}
+.post-foot{display:flex;justify-content:flex-end;margin-top:25px}
 .share{
   box-sizing:border-box;
   padding:4px 12px;
