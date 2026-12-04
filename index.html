@@ -97,6 +97,29 @@
           summary.textContent = post.summary;
           article.append(summary);
         }
+        const foot = document.createElement("div");
+foot.className = "post-foot";
+const share = document.createElement("button");
+share.type = "button";
+share.className = "share";
+share.textContent = "share";
+share.addEventListener("click", async () => {
+  const data = {title: post.title, text: post.source, url: post.url};
+  try {
+    if (navigator.share) { await navigator.share(data); return; }
+  } catch (e) {
+    if (e.name === "AbortError") return;
+  }
+  try {
+    await navigator.clipboard.writeText(post.url);
+    share.textContent = "link copied";
+    setTimeout(() => { share.textContent = "share"; }, 1500);
+  } catch (e) {
+    window.prompt("Copy link:", post.url);
+  }
+});
+foot.append(share);
+article.append(foot);
         feed.append(article);
       }
     }
