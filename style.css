@@ -18,7 +18,7 @@ body{
   margin:0;
   color:#ddd;
   font-family:"Nunito Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
-  font-size:22px;
+  font-size:21px;
   font-weight:700;
   line-height:1.1;
   text-shadow:0 2px 12px rgba(0,0,0,.35);
@@ -51,7 +51,6 @@ body{
   border-radius:14px;
   box-shadow:0 12px 40px rgba(0,0,0,.16);
 }
-
 .post-image{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin:0 0 16px;border-radius:13px;background:#eee}
 .title{display:block;color:#111;text-decoration:none;font-size:17px;line-height:1.28;font-weight:650}
 .title:hover{text-decoration:underline}
@@ -88,7 +87,7 @@ body{
   padding:4px 12px;
   border:0;
   border-radius:999px;
-  background:#666;
+  background:#888;
   color:#ddd;
   font-family:"Nunito Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
   font-size:12px;
@@ -98,7 +97,6 @@ body{
   -webkit-appearance:none;
   appearance:none;
 }
-
 
 @media(max-width:600px){
   .feed-wrap{width:calc(100% - 18px);margin:10px auto 40px}
