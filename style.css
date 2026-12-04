@@ -86,13 +86,10 @@ body{
 .share{
   box-sizing:border-box;
   margin:0;
-  padding:4px 12px;
-  border:0;
-  border-radius:999px;
-  background:#666;
-  color:#ddd;
+  background:#ddd;
+  color:#111;
   font-family:"Nunito Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
-  font-size:12px;
+  font-size:13px;
   font-weight:400;
   line-height:1.4;
   cursor:pointer;
