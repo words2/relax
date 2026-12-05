@@ -1,5 +1,16 @@
 {
   "sources": [
+    {"url":"https://www.deutschland.de/en/feed-news/rss.xml"},
+    {"url":"http://newsfeed.zeit.de/index"},
+    {"url":"https://feeds.thelocal.com/rss/de"},
+    {"url":"https://www.t-online.de/feed.rss"},
+    {"url":"https://ga.de/feed.rss"},
+    {"url":"https://squirrel-news.net/feed/"},
+    {"url":"https://www.jungewelt.de/feeds/newsticker.rss"},
+    {"url":"https://rss.sueddeutsche.de/rss/Topthemen"},
+    {"url":"https://feed.ksta.de/feed/rss/index.rss"},
+    {"url":"https://www.euronews.com/news/europe/germany"},
+    {"url":"https://www.handelsblatt.com/"},
     {"url":"https://aeon.co/feed.rss"},
     {"url":"https://artlyst.com/feed/"},
     {"url":"https://artplugged.co.uk/feed/"},
