@@ -1,7 +1,7 @@
 {
   "sources": [
     {"url":"https://www.deutschland.de/en/feed-news/rss.xml"},
-    {"url":https://spektrum.de"},
+    {"url":"https://spektrum.de"},
     {"url":"http://newsfeed.zeit.de/index"},
     {"url":"http://newsfeed.zeit.de/entdecken/index"},
     {"url":"https://feeds.thelocal.com/rss/de"},
