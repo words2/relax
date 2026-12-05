@@ -1,7 +1,5 @@
 {
   "sources": [
-    {"url":"https://www.newstatesman.com/feed"},
-    {"url":"https://englandnaturally.com/feed/"},
     {"url":"https://www.vam.ac.uk/blog/feed"},
     {"url":"https://thelondonthing.co.uk/feed/"},
     {"url":"https://www.deutschland.de/en/feed-news/rss.xml"},
