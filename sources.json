@@ -1,7 +1,6 @@
 {
   "sources": [
     {"url":"https://aeon.co/feed.rss"},
-    {"url":"https://africanpaper.com/feed/"},
     {"url":"https://artlyst.com/feed/"},
     {"url":"https://artplugged.co.uk/feed/"},
     {"url":"https://artreview.com/rss.xml"},
@@ -168,7 +167,6 @@
     {"url":"https://www.tagesschau.de/wissen"},
     {"url":"https://www.tagesschau.de/wissen/forschung"},
     {"url":"https://www.technologyreview.com/feed/"},
-    {"url":"https://www.theverge.com/rss/index.xml"},
     {"url":"https://www.udiscovermusic.com/feed/"},
     {"url":"https://www.weltderwunder.de/feed/"},
     {"url":"https://www.wired.com/feed/category/science/latest/rss"},
