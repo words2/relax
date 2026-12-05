@@ -58,6 +58,7 @@
     {"url":"https://www.raveline.de/feed/"},
     {"url":"https://rss.dw.com/rdf/rss-en-all"},
     {"url":"https://rss.dw.com/xml/rss-de-all"},
+    {"url":"https://rssproxy.migor.org/api/tf?url=https%3A%2F%2Fwww.theguardian.com%2Fuk%2Fculture%2Frss&re=none&debug=true&out=atom"},
     {"url":"https://science.nasa.gov/feed/"},
     {"url":"https://scienceblog.com/feed/"},
     {"url":"https://blog.sciencemuseum.org.uk/feed/"},
