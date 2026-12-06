@@ -1,6 +1,8 @@
 {
   "sources": [
     {"url":"https://www.factmag.com/feed/"},
+    {"url":"http://feeds.bbc.co.uk/feeds/rss/radio1/dance.xml"},
+    {"url":"http://www.bbc.co.uk/radio1/rss/rss_radio1.xml"},
     {"url":"https://feeds.feedburner.com/thelineofbestfit"},
     {"url":"https://theplayground.co.uk/feed/"},
     {"url":"https://rcrdlbl.net/feed/"},
