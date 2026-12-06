@@ -16,7 +16,7 @@ body{
 }
 .site-title{
   margin:0;
-  color:#ddd;
+  color:#aaa;
   font-family:"Nunito Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
   font-size:21px;
   font-weight:700;
@@ -30,7 +30,7 @@ body{
   padding:5px 12px;
   border:0;
   border-radius:999px;
-  background:#ddd;
+  background:#aaa;
   color:#666;
   font-family:"Nunito Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
   font-size:12px;
@@ -38,7 +38,7 @@ body{
   outline:none;
 }
 .search::placeholder{color:#555;opacity:1}
-.search:focus{box-shadow:0 0 0 1px rgba(238, 238, 238, 1)}
+.search:focus{box-shadow:0 0 0 1px rgba(170, 170, 170, 1)}
 
 .feed{
   display:flex;
@@ -47,7 +47,7 @@ body{
 }
 .post{
   padding:25px 25px;
-  background:rgba(221 221 221);
+  background:rgba(170 170 170);
   border-radius:14px;
   box-shadow:0 12px 40px rgba(0,0,0,.16);
 }
@@ -69,7 +69,7 @@ body{
   padding:4px 12px;
   border:0;
   border-radius:999px;
-  background:#ccc;
+  background:#aaa;
   color:#777;
   font-family:"Nunito Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
   font-size:12px;
@@ -87,7 +87,7 @@ body{
   padding:4px 12px;
   border:0;
   border-radius:999px;
-  background:#ccc;
+  background:#aaa;
   color:#777;
   font-family:"Nunito Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
   font-size:12px;
