@@ -199,6 +199,7 @@ body{
   }
 
   .menu {
+    border: 1px solid #1c1c1c;
     position: fixed;
     top: 70px;
     left: 17px;
