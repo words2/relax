@@ -109,7 +109,7 @@ body{
   padding: 0;
   border: 0;
   background: none;
-  color: #444;
+  color: #ddd;
   font-size: 23px;
   line-height: 1.1;
   cursor: pointer;
@@ -152,7 +152,7 @@ body{
 }
 
 .menu-title {
-  font-size: 13px;
+  font-size: 16px;
   font-weight: 700;
   color: #666;
 }
@@ -170,7 +170,7 @@ body{
   background: #ddd;
   color: #666;
   font-family: "Nunito Sans", sans-serif;
-  font-size: 13px;
+  font-size: 16px;
   text-align: center;
   text-decoration: none;
   outline: none;
@@ -200,8 +200,8 @@ body{
 
   .menu {
     position: fixed;
-    top: 65px;
-    left: 12px;
+    top: 67px;
+    left: 14px;
     margin: 0;
     width: 200px;
     height: auto;
