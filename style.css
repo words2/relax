@@ -98,64 +98,111 @@ body{
   appearance:none;
 }
 
-.menu-btn{
-  position:fixed;
-  top:21px;
-  left:0;
-  margin-left:100px;
-  z-index:30;
-  padding:0;
-  border:0;
-  background:none;
-  color:#ddd;
-  font-size:23px;
-  line-height:1.1;
-  cursor:pointer;
-  -webkit-appearance:none;
-  appearance:none;
-}
-.menu{
-  position:fixed;
-  top:58px;
-  left:0;
-  margin-left:100px;
-  z-index:30;
-  box-sizing:border-box;
-  width:200px;
-  height:800px;
-  max-height:calc(100vh - 74px);
-  overflow-y:auto;
-  padding:14px 12px;
-  background:#ddd;
-  border-radius:14px;
-  display:flex;
-  flex-direction:column;
-  gap:14px;
-  text-align:center;
-}
-.menu[hidden]{display:none}
-.menu-group{display:flex;flex-direction:column;align-items:center;gap:6px}
-.menu-title{font-size:13px;font-weight:700;color:#666}
-.menu a{
-  display:block;
-  flex:1 1 auto;
-  width:100%;
-  max-width:150px;
-  box-sizing:border-box;
-  padding:5px 12px;
-  border-radius:999px;
-  background:#ddd;
-  color:#666;
-  font-family:"Nunito Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
-  font-size:13px;
-  text-align:center;
-  text-decoration:none;
-  outline:none;
-}
-.menu a:hover{font-weight:700;color:#000}
 
-@media(max-width:600px){
-  .feed-wrap{width:calc(100% - 18px);margin:10px auto 40px}
-  .post{padding:18px}
-  .title{font-size:19px}
+/* MENU BUTTON */
+
+.menu-btn {
+  position: fixed;
+  top: 21px;
+  left: 100px;
+  z-index: 100;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #444;
+  font-size: 23px;
+  line-height: 1.1;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+/* MENU */
+
+.menu {
+  position: fixed;
+  top: 58px;
+  left: 100px;
+  z-index: 99;
+  box-sizing: border-box;
+  width: 200px;
+  height: 800px;
+  max-height: calc(100vh - 74px);
+  overflow-y: auto;
+  padding: 14px 12px;
+  background: #ddd;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  text-align: center;
+}
+
+#menu[hidden] {
+  display: none !important;
+}
+
+/* MENU GROUPS */
+
+.menu-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.menu-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #666;
+}
+
+/* MENU LINKS */
+
+.menu a {
+  display: block;
+  flex: 1 1 auto;
+  width: 100%;
+  max-width: 150px;
+  box-sizing: border-box;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: #ddd;
+  color: #666;
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 13px;
+  text-align: center;
+  text-decoration: none;
+  outline: none;
+}
+
+.menu a:hover {
+  font-weight: 700;
+  color: #000;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+  .header-title {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .menu-btn {
+    position: static;
+    margin: 0;
+    flex-shrink: 0;
+  }
+
+  .menu {
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 0;
+    margin: 0;
+  }
+
 }
