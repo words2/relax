@@ -183,10 +183,10 @@ body{
 
 /* MOBILE */
 
+
 @media (max-width: 600px) {
 
   .header-title {
-    position: relative;
     display: flex;
     align-items: center;
     gap: 12px;
@@ -199,10 +199,15 @@ body{
   }
 
   .menu {
-    position: absolute;
-    top: calc(100% + 10px);
-    left: 0;
+    position: fixed;
+    top: 65px;
+    left: 12px;
     margin: 0;
+    width: 200px;
+    height: auto;
+    max-height: calc(100dvh - 85px);
+    overflow-y: auto;
   }
 
 }
+
