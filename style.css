@@ -121,7 +121,7 @@ body{
 
 .menu {
   position: fixed;
-  top: 72px;
+  top: 68px;
   left: 100px;
   z-index: 99;
   box-sizing: border-box;
