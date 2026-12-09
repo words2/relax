@@ -122,11 +122,11 @@ body{
 .menu {
   position: fixed;
   top: 70px;
-  left: 100px;
+  left: 200px;
   z-index: 99;
   box-sizing: border-box;
   width: 200px;
-  height: 800px;
+  height: 750px;
   max-height: calc(100vh - 74px);
   overflow-y: auto;
   padding: 14px 12px;
