@@ -104,7 +104,7 @@ body{
 .menu-btn {
   position: fixed;
   top: 21px;
-  left: 200px;
+  left: 220px;
   z-index: 100;
   padding: 0;
   border: 0;
@@ -122,11 +122,11 @@ body{
 .menu {
   position: fixed;
   top: 70px;
-  left: 200px;
+  left: 220px;
   z-index: 99;
   box-sizing: border-box;
   width: 200px;
-  height: 750px;
+  height: 780px;
   max-height: calc(100vh - 74px);
   overflow-y: auto;
   padding: 14px 12px;
