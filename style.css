@@ -148,7 +148,7 @@ body{
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 6px;
+  gap: 3px;
 }
 
 .menu-title {
