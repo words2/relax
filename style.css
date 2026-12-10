@@ -98,7 +98,6 @@ body{
   appearance:none;
 }
 
-
 /* MENU BUTTON */
 
 .menu-btn {
@@ -165,7 +164,7 @@ body{
   width: 100%;
   max-width: 150px;
   box-sizing: border-box;
-  padding: 5px 12px;
+  padding: 2px 12px;
   border-radius: 999px;
   background: #ddd;
   color: #222;
@@ -182,7 +181,6 @@ body{
 }
 
 /* MOBILE */
-
 
 @media (max-width: 600px) {
 
