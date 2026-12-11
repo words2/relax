@@ -133,7 +133,7 @@ body{
   border-radius: 14px;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 4px;
   text-align: center;
 }
 
