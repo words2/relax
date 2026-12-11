@@ -274,6 +274,9 @@
     const menuBtn = document.getElementById("menuBtn");
 
     for (const [title, items] of MENU) {
+      const rows = MENU.reduce((n, [, items]) => n + items.length + 1, 0);
+      const row = Math.min(26, Math.floor((790 - 24 - 6 * (MENU.length - 1)) / rows));
+      menuEl.style.setProperty("--row", row + "px");
       const group = document.createElement("div");
       group.className = "menu-group";
 
