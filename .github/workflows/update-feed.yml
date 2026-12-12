@@ -2,7 +2,7 @@ name: Update feed
 
 on:
   schedule:
-    - cron: "8,38 * * * *"
+    - cron: "19,49 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
