@@ -47,9 +47,10 @@ body{
 }
 .post{
   padding:20px 20px;
-  background:rgba(221 221 221);
+  background:rgb(68 68 68);
   border-radius:14px;
   box-shadow:0 12px 40px rgba(0,0,0,.16);
+  color: #ddd;
 }
 .post-image{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin:0 0 16px;border-radius:13px;background:#eee}
 .title{display:block;color:#111;text-decoration:none;font-size:17px;line-height:1.28;font-weight:650}
