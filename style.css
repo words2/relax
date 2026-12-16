@@ -50,13 +50,12 @@ body{
   background:rgb(68 68 68);
   border-radius:14px;
   box-shadow:0 12px 40px rgba(0,0,0,.16);
-  color: #ddd;
 }
 .post-image{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin:0 0 16px;border-radius:13px;background:#eee}
-.title{display:block;color:#111;text-decoration:none;font-size:17px;line-height:1.28;font-weight:650}
+.title{display:block;color:#ddd;text-decoration:none;font-size:17px;line-height:1.28;font-weight:650}
 .title:hover{text-decoration:underline}
-.meta{margin-top:9px;color:#666;font-size:13px}
-.summary{margin:10px 0 0;color:#333;font-size:16px;line-height:1.45}
+.meta{margin-top:9px;color:#bbb;font-size:13px}
+.summary{margin:10px 0 0;color:#ccc;font-size:16px;line-height:1.45}
 .status{
   display:flex;
   flex-direction:column;
