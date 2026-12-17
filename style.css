@@ -103,7 +103,7 @@ body{
 .menu-btn {
   position: fixed;
   top: 22px;
-  left: 400px;
+  left: calc(50% + 340px); /* 300px = pol feedu, 40px = medzera */
   z-index: 100;
   padding: 0;
   border: 0;
@@ -121,7 +121,7 @@ body{
 .menu {
   position: fixed;
   top: 70px;
-  left: 215px;
+  left: min(calc(50% + 340px), calc(100% - 216px)); /* nevytečie z obrazovky */
   z-index: 99;
   box-sizing: border-box;
   width: 200px;
@@ -188,7 +188,7 @@ body{
 
 /* MOBILE */
 
-@media (max-width: 600px) {
+@media (max-width: 760px) {
 
   .header-title {
     display: flex;
@@ -198,7 +198,8 @@ body{
 
   .menu-btn {
     position: static;
-    margin: 0;
+    order: 1;            /* za nadpis */
+    margin: 0 0 0 auto;  /* úplne doprava */
     flex-shrink: 0;
   }
 
@@ -206,7 +207,8 @@ body{
     border: 1px solid #1c1c1c;
     position: fixed;
     top: 66px;
-    left: 16px;
+    left: auto;
+    right: max(16px, calc(50% - 300px)); /* zarovno s pravým okrajom feedu */
     margin: 0;
     width: 200px;
     height: auto;
