@@ -124,7 +124,7 @@ body{
   left: min(calc(50% + 320px), calc(100% - 216px)); /* nevytečie z obrazovky */
   z-index: 99;
   box-sizing: border-box;
-  width: 200px;
+  width: 150px;
   height: 790px;
   max-height: calc(100vh - 74px);
   overflow-y: auto;
