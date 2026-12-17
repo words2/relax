@@ -103,13 +103,13 @@ body{
 .menu-btn {
   position: fixed;
   top: 22px;
-  left: calc(50% + 340px); /* 300px = pol feedu, 40px = medzera */
+  left: calc(50% + 320px); /* 300px = pol feedu, 40px = medzera */
   z-index: 100;
   padding: 0;
   border: 0;
   background: none;
   color: #ddd;
-  font-size:30px;
+  font-size:23px;
   line-height: 1.1;
   cursor: pointer;
   -webkit-appearance: none;
@@ -121,7 +121,7 @@ body{
 .menu {
   position: fixed;
   top: 70px;
-  left: min(calc(50% + 340px), calc(100% - 216px)); /* nevytečie z obrazovky */
+  left: min(calc(50% + 320px), calc(100% - 216px)); /* nevytečie z obrazovky */
   z-index: 99;
   box-sizing: border-box;
   width: 200px;
