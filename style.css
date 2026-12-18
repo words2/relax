@@ -116,12 +116,12 @@ button,input{font-family:inherit}
 }
 .menu a:hover{font-weight:700;color:#000}
 
-/* MOBILE */
+* MOBILE */
 
 @media (max-width:760px){
   .header-title{display:flex;align-items:center;gap:12px}
-  .menu-btn{position:static;order:1;margin:0;flex-shrink:0}
-  .search{order:2;font-size:16px}
+  .search{font-size:16px} /* bez priblíženia na telefóne */
+  .menu-btn{position:static;margin-left:30px;flex-shrink:0}
   .menu{
     top:66px;
     left:auto;
