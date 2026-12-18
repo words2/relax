@@ -120,7 +120,7 @@ button,input{font-family:inherit}
 
 @media (max-width:760px){
   .header-title{display:flex;align-items:center;gap:12px}
-  .menu-btn{position:static;order:1;margin:0 0 0 -20px;flex-shrink:0}
+  .menu-btn{position:static;order:1;margin:0 0 0 60px;flex-shrink:0}
   .search{font-size:16px}
   .menu{
     top:66px;
