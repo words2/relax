@@ -120,8 +120,8 @@ button,input{font-family:inherit}
 
 @media (max-width:760px){
   .header-title{display:flex;align-items:center;gap:12px}
-  .search{font-size:16px} /* bez priblíženia na telefóne */
-  .menu-btn{position:static;order:1;margin:0 0 0 auto;flex-shrink:0}
+  .menu-btn{position:static;order:0;margin:0;flex-shrink:0}
+  .search{order:1;font-size:16px}
   .menu{
     top:66px;
     left:auto;
