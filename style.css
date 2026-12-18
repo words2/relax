@@ -116,7 +116,7 @@ button,input{font-family:inherit}
 }
 .menu a:hover{font-weight:700;color:#000}
 
-* MOBILE */
+/* MOBILE */
 
 @media (max-width:760px){
   .header-title{display:flex;align-items:center;gap:12px}
