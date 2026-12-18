@@ -126,7 +126,7 @@ button,input{font-family:inherit}
     top:66px;
     left:auto;
     right:max(16px,calc(50% - 300px));
-    width:200px;
+    width:150px;
     height:auto;
     max-height:calc(100dvh - 85px);
     border:1px solid #1c1c1c;
