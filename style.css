@@ -94,7 +94,7 @@ button,input{font-family:inherit}
   gap:6px;
   text-align:left;
 }
-.menu-group{display:flex;flex-direction:column;align-items:left;flex:0 0 auto}
+.menu-group{display:flex;flex-direction:column;flex:0 0 auto}
 
 .menu-title,.menu a{
   height:var(--row,22px);
