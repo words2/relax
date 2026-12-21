@@ -14,7 +14,7 @@ button,input{font-family:inherit}
 
 .search{
   flex:1;
-  max-width:150px;
+  max-width:130px;
   box-sizing:border-box;
   padding:5px 12px;
   border:0;
@@ -126,7 +126,7 @@ button,input{font-family:inherit}
     top:72px;
     left:auto;
     right:max(16px,calc(50% - 300px));
-    width:150px;
+    width:130px;
     height:auto;
     max-height:calc(100dvh - 85px);
     border:1px solid #1c1c1c;
