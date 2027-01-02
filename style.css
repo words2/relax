@@ -113,8 +113,9 @@ button,input{font-family:inherit}
   border-radius:999px;
   text-decoration:none;
   outline:none;
+  transition:background .15s, color .15s;
 }
-.menu a:hover{font-weight:700;color:#000}
+.menu a:hover{font-weight:700;color:#000;background:#555}
 
 /* MOBILE */
 
