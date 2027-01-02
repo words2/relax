@@ -110,12 +110,12 @@ button,input{font-family:inherit}
   max-width:150px;
   box-sizing:border-box;
   padding:0 12px;
-  border-radius:999px;
+  border-radius:14px;
   text-decoration:none;
   outline:none;
   transition:background .15s, color .15s;
 }
-.menu a:hover{font-weight:700;color:#000;background:#9a9c9c}
+.menu a:hover{font-weight:700;color:#000;background:#a3a6a7}
 
 /* MOBILE */
 
