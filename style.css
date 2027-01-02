@@ -115,7 +115,7 @@ button,input{font-family:inherit}
   outline:none;
   transition:background .15s, color .15s;
 }
-.menu a:hover{font-weight:700;color:#000;background:#a3a6a7}
+.menu a:hover{font-weight:700;color:#000;background:#eee}
 
 /* MOBILE */
 
